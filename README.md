@@ -81,6 +81,8 @@ pip install -r requirements.txt
 python main.py
 ```
 
+**Windows shortcut:** once the virtual environment is set up, you can double-click `VFXdependency_validator.bat` in the project folder. It activates `.venv` and starts the app for you, so you don't need to open a terminal.
+
 Pick a project from the dropdown, switch between **Assets** and **Shots**, and click any row to see its dependency details.
 
 You can also run the validator on its own and print the results to the console:
