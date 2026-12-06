@@ -1,0 +1,49 @@
+{
+  "shot": "SQ200_SH090",
+  "sequence": "SQ200",
+  "name": "SH090",
+  "build": "2026-08-25T13:30:00+00:00",
+  "author": "K.Adeyemi",
+  "packages": {
+    "env_forest": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v003",
+      "lookdev": "v004",
+      "scatter": "v001",
+      "proxy": "v005"
+    },
+    "creature_wolf": {
+      "model": "v002",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v003",
+      "groom": "v003",
+      "muscle": "v001",
+      "cache": "v002"
+    },
+    "prop_lantern": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v001"
+    },
+    "veg_moss": {
+      "model": "v005",
+      "texture": "v004",
+      "shader": "v003",
+      "proxy": "v002",
+      "scatter": "v002"
+    },
+    "veg_pine": {
+      "model": "v002",
+      "texture": "v003",
+      "shader": "v002",
+      "proxy": "v004",
+      "scatter": "v002"
+    },
+    "lightrig_ext_dusk": {
+      "hdri": "v003",
+      "lights": "v004"
+    }
+  }
+}

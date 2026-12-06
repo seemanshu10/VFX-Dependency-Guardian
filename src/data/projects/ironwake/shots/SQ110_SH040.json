@@ -1,0 +1,48 @@
+{
+  "shot": "SQ110_SH040",
+  "sequence": "SQ110",
+  "name": "SH040",
+  "build": "2026-06-29T10:45:00+00:00",
+  "author": "J.Kowalski",
+  "packages": {
+    "env_bridge": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v002",
+      "layout": "v002",
+      "scatter": "v002",
+      "proxy": "v003"
+    },
+    "char_captain": {
+      "model": "v001",
+      "rig": "v001",
+      "texture": "v001",
+      "shader": "v003",
+      "groom": "v004",
+      "blendshape": "v001",
+      "anim": "v004",
+      "cache": "v002"
+    },
+    "char_engineer": {
+      "model": "v004",
+      "rig": "v004",
+      "texture": "v005",
+      "shader": "v004",
+      "groom": "v004",
+      "blendshape": "v003",
+      "cloth": "v003",
+      "anim": "v002",
+      "cache": "v003"
+    },
+    "prop_helmet": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v004",
+      "rig": "v002"
+    },
+    "lightrig_int_bridge": {
+      "hdri": "v002",
+      "lights": "v001"
+    }
+  }
+}

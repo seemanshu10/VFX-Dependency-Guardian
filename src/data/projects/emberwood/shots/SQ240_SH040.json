@@ -1,0 +1,67 @@
+{
+  "shot": "SQ240_SH040",
+  "sequence": "SQ240",
+  "name": "SH040",
+  "build": "2026-08-26T18:00:00+00:00",
+  "author": "R.Patel",
+  "packages": {
+    "env_forest": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v003",
+      "lookdev": "v004",
+      "layout": "v003",
+      "scatter": "v001",
+      "proxy": "v005"
+    },
+    "creature_owl": {
+      "model": "v002",
+      "rig": "v002",
+      "texture": "v005",
+      "groom": "v003",
+      "muscle": "v002",
+      "anim": "v001",
+      "cache": "v001"
+    },
+    "char_child": {
+      "model": "v001",
+      "rig": "v001",
+      "texture": "v001",
+      "shader": "v002",
+      "groom": "v003",
+      "blendshape": "v003",
+      "cloth": "v003",
+      "anim": "v003"
+    },
+    "char_elder": {
+      "model": "v001",
+      "rig": "v002",
+      "texture": "v002",
+      "shader": "v003",
+      "groom": "v003",
+      "blendshape": "v002",
+      "cloth": "v005",
+      "anim": "v002",
+      "cache": "v002"
+    },
+    "prop_bow": {
+      "model": "v002",
+      "texture": "v001",
+      "shader": "v001",
+      "rig": "v002"
+    },
+    "prop_staff": {
+      "model": "v004",
+      "texture": "v002",
+      "rig": "v003"
+    },
+    "fx_mist": {
+      "fx": "v004",
+      "cache": "v005"
+    },
+    "lightrig_ext_dusk": {
+      "hdri": "v003",
+      "lights": "v004"
+    }
+  }
+}

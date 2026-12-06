@@ -1,0 +1,72 @@
+{
+  "asset": "prop_cart",
+  "name": "Hay Cart",
+  "type": "prop",
+  "created": "2026-06-03T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-03T14:40:00+00:00",
+          "author": "h.ito",
+          "notes": "Hero closeup detail pass."
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-06-08T14:15:00+00:00",
+          "author": "h.ito",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-04T14:15:00+00:00",
+          "author": "y.park",
+          "notes": "UDIM resolution bumped to 8K."
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-05T14:00:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-06-09T13:40:00+00:00",
+          "author": "y.park",
+          "notes": "Roughness response fixed."
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-06-18T14:50:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-06-28T13:15:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "rig": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-06-09T11:45:00+00:00",
+          "author": "b.costa",
+          "notes": "Facial controls added."
+        }
+      }
+    }
+  }
+}

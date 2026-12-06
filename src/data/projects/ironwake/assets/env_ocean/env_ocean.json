@@ -1,0 +1,162 @@
+{
+  "asset": "env_ocean",
+  "name": "Open Ocean",
+  "type": "environment",
+  "created": "2026-04-19T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-19T11:00:00+00:00",
+          "author": "f.weber",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-28T14:45:00+00:00",
+          "author": "f.weber",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-05-07T18:50:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-23T10:15:00+00:00",
+          "author": "y.park",
+          "notes": "UDIM resolution bumped to 8K."
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-04-28T14:40:00+00:00",
+          "author": "y.park",
+          "notes": "Wear and dirt pass."
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-23T13:00:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-05-03T11:30:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-05-14T09:20:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v004": {
+          "status": "DEPRECATED",
+          "published": "2026-05-21T11:15:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v005": {
+          "status": "AVAILABLE",
+          "published": "2026-05-26T08:30:00+00:00",
+          "author": "s.dubois",
+          "notes": "Roughness response fixed."
+        }
+      }
+    },
+    "lookdev": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-28T15:50:00+00:00",
+          "author": "g.rossi",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-05-08T15:00:00+00:00",
+          "author": "g.rossi",
+          "notes": "Lighting response reworked."
+        }
+      }
+    },
+    "layout": {
+      "versions": {
+        "v001": {
+          "status": "PENDING",
+          "published": "2026-04-23T09:05:00+00:00",
+          "author": "t.brandt",
+          "notes": "Camera-driven layout adjustments."
+        }
+      }
+    },
+    "scatter": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-05-04T11:00:00+00:00",
+          "author": "v.singh",
+          "notes": "Awaiting review."
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-05-11T12:15:00+00:00",
+          "author": "v.singh",
+          "notes": "Supervisor feedback addressed."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-05-17T14:40:00+00:00",
+          "author": "v.singh",
+          "notes": ""
+        }
+      }
+    },
+    "proxy": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-05-01T14:45:00+00:00",
+          "author": "t.brandt",
+          "notes": "Minor fixes."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-05-12T14:40:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-05-18T18:30:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-06-01T15:30:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        },
+        "v005": {
+          "status": "AVAILABLE",
+          "published": "2026-06-11T13:40:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

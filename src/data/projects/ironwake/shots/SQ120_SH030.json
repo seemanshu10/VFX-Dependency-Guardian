@@ -1,0 +1,50 @@
+{
+  "shot": "SQ120_SH030",
+  "sequence": "SQ120",
+  "name": "SH030",
+  "build": "2026-06-30T17:30:00+00:00",
+  "author": "A.Mendes",
+  "packages": {
+    "env_engine_room": {
+      "model": "v002",
+      "texture": "v002",
+      "shader": "v002",
+      "lookdev": "v002",
+      "layout": "v005",
+      "scatter": "v001",
+      "proxy": "v001"
+    },
+    "char_pilot": {
+      "model": "v003",
+      "rig": "v003",
+      "texture": "v004",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v003",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v003"
+    },
+    "prop_helmet": {
+      "model": "v003",
+      "texture": "v001",
+      "rig": "v002"
+    },
+    "fx_explosion": {
+      "fx": "v002",
+      "cache": "v001"
+    },
+    "vehicle_dropship": {
+      "model": "v005",
+      "texture": "v003",
+      "shader": "v004",
+      "rig": "v001",
+      "lookdev": "v003",
+      "proxy": "v002"
+    },
+    "lightrig_ext_storm": {
+      "hdri": "v002",
+      "lights": "v004"
+    }
+  }
+}

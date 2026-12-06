@@ -1,0 +1,152 @@
+{
+  "asset": "char_captain",
+  "name": "Captain Reyes",
+  "type": "character",
+  "created": "2026-04-15T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-15T12:20:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        }
+      }
+    },
+    "rig": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-19T09:00:00+00:00",
+          "author": "b.costa",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-17T13:40:00+00:00",
+          "author": "y.park",
+          "notes": "UDIM resolution bumped to 8K."
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-24T13:50:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-05-08T12:20:00+00:00",
+          "author": "s.dubois",
+          "notes": "Roughness response fixed."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-05-13T10:30:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "groom": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-27T15:05:00+00:00",
+          "author": "k.tanaka",
+          "notes": "Blocking pass only."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-05-08T15:05:00+00:00",
+          "author": "k.tanaka",
+          "notes": "Awaiting supervisor review."
+        },
+        "v003": {
+          "status": "AVAILABLE",
+          "published": "2026-05-14T19:45:00+00:00",
+          "author": "k.tanaka",
+          "notes": "Clumping and frizz pass."
+        },
+        "v004": {
+          "status": "AVAILABLE",
+          "published": "2026-05-20T19:00:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        }
+      }
+    },
+    "blendshape": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-05-05T12:20:00+00:00",
+          "author": "m.okafor",
+          "notes": ""
+        }
+      }
+    },
+    "cloth": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-27T14:00:00+00:00",
+          "author": "r.silva",
+          "notes": ""
+        }
+      }
+    },
+    "anim": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-05-13T09:20:00+00:00",
+          "author": "c.obi",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-05-21T12:00:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-05-26T09:45:00+00:00",
+          "author": "j.rivera",
+          "notes": "Client notes addressed."
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-06-01T07:50:00+00:00",
+          "author": "n.haddad",
+          "notes": "Client notes addressed."
+        }
+      }
+    },
+    "cache": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-04-23T15:45:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-05-07T12:50:00+00:00",
+          "author": "j.rivera",
+          "notes": "Resim with new collisions."
+        }
+      }
+    }
+  }
+}

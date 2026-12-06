@@ -1,0 +1,32 @@
+{
+  "shot": "SQ240_SH060",
+  "sequence": "SQ240",
+  "name": "SH060",
+  "build": "2026-08-28T09:15:00+00:00",
+  "author": "H.Sato",
+  "packages": {
+    "env_forest": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v003",
+      "lookdev": "v004",
+      "layout": "v001",
+      "scatter": "v001",
+      "proxy": "v005"
+    },
+    "char_elder": {
+      "model": "v001",
+      "rig": "v002",
+      "texture": "v002",
+      "shader": "v003",
+      "blendshape": "v002",
+      "cloth": "v005",
+      "anim": "v002",
+      "cache": "v002"
+    },
+    "lightrig_ext_dusk": {
+      "hdri": "v003",
+      "lights": "v004"
+    }
+  }
+}

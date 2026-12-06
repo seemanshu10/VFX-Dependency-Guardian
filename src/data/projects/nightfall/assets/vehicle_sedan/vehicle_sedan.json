@@ -1,0 +1,134 @@
+{
+  "asset": "vehicle_sedan",
+  "name": "1950s Sedan",
+  "type": "vehicle",
+  "created": "2026-02-17T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-02-17T16:50:00+00:00",
+          "author": "f.weber",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-02-27T14:40:00+00:00",
+          "author": "f.weber",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-02-18T12:45:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-02-26T10:45:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-02-21T14:20:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "PENDING",
+          "published": "2026-03-07T16:20:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "rig": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-02-20T14:00:00+00:00",
+          "author": "b.costa",
+          "notes": "Space switching added."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-02-27T15:50:00+00:00",
+          "author": "b.costa",
+          "notes": "Space switching added."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-03-05T17:00:00+00:00",
+          "author": "b.costa",
+          "notes": "Rebuilt on latest model."
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-03-14T18:50:00+00:00",
+          "author": "m.okafor",
+          "notes": ""
+        }
+      }
+    },
+    "lookdev": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-02-21T11:50:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-02-27T16:20:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-03-13T14:30:00+00:00",
+          "author": "g.rossi",
+          "notes": ""
+        },
+        "v004": {
+          "status": "AVAILABLE",
+          "published": "2026-03-19T16:05:00+00:00",
+          "author": "l.novak",
+          "notes": "Lighting response reworked."
+        }
+      }
+    },
+    "proxy": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-03-04T16:05:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-03-12T15:05:00+00:00",
+          "author": "t.brandt",
+          "notes": "Supervisor feedback addressed."
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-03-17T19:00:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

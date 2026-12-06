@@ -1,0 +1,59 @@
+{
+  "shot": "SQ110_SH050",
+  "sequence": "SQ110",
+  "name": "SH050",
+  "build": "2026-06-30T23:00:00+00:00",
+  "author": "S.Okoro",
+  "packages": {
+    "env_bridge": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v002",
+      "lookdev": "v001",
+      "layout": "v002",
+      "scatter": "v002"
+    },
+    "creature_leviathan": {
+      "model": "v002",
+      "rig": "v004",
+      "shader": "v003",
+      "groom": "v002",
+      "muscle": "v001",
+      "anim": "v004",
+      "cache": "v001"
+    },
+    "char_captain": {
+      "model": "v001",
+      "rig": "v001",
+      "texture": "v001",
+      "shader": "v003",
+      "groom": "v004",
+      "blendshape": "v001",
+      "cloth": "v001",
+      "anim": "v004",
+      "cache": "v002"
+    },
+    "char_engineer": {
+      "model": "v004",
+      "rig": "v004",
+      "texture": "v005",
+      "shader": "v004",
+      "groom": "v004",
+      "blendshape": "v003",
+      "cloth": "v003",
+      "anim": "v002",
+      "cache": "v003"
+    },
+    "vehicle_dropship": {
+      "model": "v005",
+      "texture": "v003",
+      "shader": "v004",
+      "rig": "v001",
+      "lookdev": "v003"
+    },
+    "lightrig_int_bridge": {
+      "hdri": "v002",
+      "lights": "v001"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "shot": "SQ040_SH040",
+  "sequence": "SQ040",
+  "name": "SH040",
+  "build": "2026-04-17T16:45:00+00:00",
+  "author": "M.Lindqvist",
+  "packages": {
+    "env_docks": {
+      "model": "v004",
+      "texture": "v001",
+      "shader": "v005",
+      "lookdev": "v002",
+      "layout": "v002",
+      "proxy": "v001"
+    },
+    "char_detective": {
+      "model": "v004",
+      "rig": "v002",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v002",
+      "cloth": "v001",
+      "anim": "v001",
+      "cache": "v002"
+    },
+    "prop_fedora": {
+      "model": "v001",
+      "texture": "v003",
+      "rig": "v005"
+    },
+    "prop_microphone": {
+      "model": "v001",
+      "texture": "v004",
+      "shader": "v001",
+      "rig": "v002"
+    },
+    "dmp_skyline": {
+      "painting": "v004",
+      "projection": "v005"
+    },
+    "crowd_civilian": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v002",
+      "rig": "v001",
+      "anim": "v002",
+      "agent": "v003"
+    },
+    "lightrig_int_club": {
+      "hdri": "v003",
+      "lights": "v001"
+    }
+  }
+}

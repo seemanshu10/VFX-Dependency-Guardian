@@ -1,0 +1,37 @@
+{
+  "shot": "SQ010_SH040",
+  "sequence": "SQ010",
+  "name": "SH040",
+  "build": "2026-04-14T11:30:00+00:00",
+  "author": "R.Patel",
+  "packages": {
+    "env_alley": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v003",
+      "layout": "v003",
+      "scatter": "v002",
+      "proxy": "v002"
+    },
+    "char_detective": {
+      "model": "v004",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v002",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v002"
+    },
+    "prop_microphone": {
+      "model": "v001",
+      "texture": "v004",
+      "shader": "v002"
+    },
+    "lightrig_ext_night": {
+      "hdri": "v003",
+      "lights": "v004"
+    }
+  }
+}

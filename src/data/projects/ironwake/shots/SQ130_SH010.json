@@ -1,0 +1,55 @@
+{
+  "shot": "SQ130_SH010",
+  "sequence": "SQ130",
+  "name": "SH010",
+  "build": "2026-07-02T07:45:00+00:00",
+  "author": "J.Kowalski",
+  "packages": {
+    "set_deck": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v003",
+      "layout": "v004",
+      "proxy": "v002",
+      "lookdev": "v003"
+    },
+    "char_engineer": {
+      "model": "v004",
+      "rig": "v004",
+      "texture": "v005",
+      "shader": "v001",
+      "groom": "v004",
+      "blendshape": "v003",
+      "cloth": "v003",
+      "anim": "v002",
+      "cache": "v003"
+    },
+    "prop_helmet": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v004"
+    },
+    "vehicle_submarine": {
+      "model": "v002",
+      "texture": "v004",
+      "shader": "v005",
+      "rig": "v004",
+      "lookdev": "v001",
+      "proxy": "v002"
+    },
+    "fx_ocean_spray": {
+      "fx": "v002",
+      "cache": "v005"
+    },
+    "lightrig_int_bridge": {
+      "hdri": "v002",
+      "lights": "v002"
+    },
+    "prop_console": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v003",
+      "rig": "v002"
+    }
+  }
+}

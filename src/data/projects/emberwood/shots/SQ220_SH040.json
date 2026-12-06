@@ -1,0 +1,37 @@
+{
+  "shot": "SQ220_SH040",
+  "sequence": "SQ220",
+  "name": "SH040",
+  "build": "2026-08-27T09:45:00+00:00",
+  "author": "L.Fontaine",
+  "packages": {
+    "env_cave": {
+      "model": "v001",
+      "texture": "v004",
+      "shader": "v003",
+      "lookdev": "v002",
+      "layout": "v002",
+      "scatter": "v002",
+      "proxy": "v003"
+    },
+    "creature_dragon": {
+      "model": "v001",
+      "rig": "v001",
+      "texture": "v002",
+      "shader": "v002",
+      "groom": "v004",
+      "anim": "v003",
+      "cache": "v003"
+    },
+    "veg_moss": {
+      "model": "v005",
+      "texture": "v004",
+      "shader": "v003",
+      "proxy": "v002"
+    },
+    "lightrig_ext_dusk": {
+      "hdri": "v003",
+      "lights": "v004"
+    }
+  }
+}

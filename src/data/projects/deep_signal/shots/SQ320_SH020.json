@@ -1,0 +1,44 @@
+{
+  "shot": "SQ320_SH020",
+  "sequence": "SQ320",
+  "name": "SH020",
+  "build": "2026-06-05T20:30:00+00:00",
+  "author": "D.Herrera",
+  "packages": {
+    "set_airlock": {
+      "model": "v002",
+      "texture": "v002",
+      "shader": "v003",
+      "layout": "v004",
+      "proxy": "v001"
+    },
+    "char_commander": {
+      "model": "v002",
+      "rig": "v002",
+      "shader": "v002",
+      "groom": "v002",
+      "blendshape": "v005",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v004"
+    },
+    "prop_spacesuit": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v003",
+      "rig": "v001"
+    },
+    "fx_dust": {
+      "fx": "v001",
+      "cache": "v004"
+    },
+    "dmp_earthrise": {
+      "painting": "v005",
+      "projection": "v003"
+    },
+    "lightrig_ext_lunar": {
+      "hdri": "v002",
+      "lights": "v003"
+    }
+  }
+}

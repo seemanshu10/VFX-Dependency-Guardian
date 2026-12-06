@@ -1,0 +1,55 @@
+{
+  "shot": "SQ310_SH010",
+  "sequence": "SQ310",
+  "name": "SH010",
+  "build": "2026-06-04T18:15:00+00:00",
+  "author": "D.Herrera",
+  "packages": {
+    "env_lunar_surface": {
+      "model": "v003",
+      "texture": "v003",
+      "shader": "v003",
+      "lookdev": "v001",
+      "layout": "v001",
+      "scatter": "v001"
+    },
+    "creature_swarm": {
+      "model": "v002",
+      "rig": "v003",
+      "texture": "v002",
+      "shader": "v002",
+      "groom": "v004",
+      "muscle": "v004",
+      "anim": "v002",
+      "cache": "v002"
+    },
+    "char_scientist": {
+      "model": "v002",
+      "rig": "v004",
+      "texture": "v002",
+      "shader": "v002",
+      "groom": "v003",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v001"
+    },
+    "prop_spacesuit": {
+      "model": "v001",
+      "texture": "v002",
+      "rig": "v001"
+    },
+    "prop_tablet": {
+      "model": "v003",
+      "texture": "v001",
+      "rig": "v003"
+    },
+    "fx_dust": {
+      "fx": "v003",
+      "cache": "v004"
+    },
+    "lightrig_int_station": {
+      "hdri": "v003",
+      "lights": "v001"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "shot": "SQ230_SH010",
+  "sequence": "SQ230",
+  "name": "SH010",
+  "build": "2026-08-29T05:30:00+00:00",
+  "author": "K.Adeyemi",
+  "packages": {
+    "env_river": {
+      "model": "v003",
+      "texture": "v003",
+      "shader": "v002",
+      "lookdev": "v003",
+      "layout": "v003",
+      "scatter": "v002"
+    },
+    "creature_wolf": {
+      "model": "v001",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v003",
+      "groom": "v003",
+      "muscle": "v001",
+      "anim": "v001",
+      "cache": "v002"
+    },
+    "lightrig_int_cave": {
+      "hdri": "v002",
+      "lights": "v002"
+    }
+  }
+}

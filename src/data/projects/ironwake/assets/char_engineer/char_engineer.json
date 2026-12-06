@@ -1,0 +1,236 @@
+{
+  "asset": "char_engineer",
+  "name": "Chief Engineer",
+  "type": "character",
+  "created": "2026-04-15T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-04-15T11:50:00+00:00",
+          "author": "f.weber",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-04-19T15:45:00+00:00",
+          "author": "l.novak",
+          "notes": "Client note: silhouette tweak."
+        },
+        "v003": {
+          "status": "AVAILABLE",
+          "published": "2026-04-27T16:00:00+00:00",
+          "author": "f.weber",
+          "notes": "UVs relaid for UDIMs."
+        },
+        "v004": {
+          "status": "AVAILABLE",
+          "published": "2026-05-11T20:30:00+00:00",
+          "author": "a.chen",
+          "notes": ""
+        }
+      }
+    },
+    "rig": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-17T14:05:00+00:00",
+          "author": "b.costa",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-30T18:20:00+00:00",
+          "author": "b.costa",
+          "notes": "Facial controls added."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-05-04T21:15:00+00:00",
+          "author": "m.okafor",
+          "notes": "Rebuilt on latest model."
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-05-11T02:15:00+00:00",
+          "author": "m.okafor",
+          "notes": "Facial controls added."
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-19T14:30:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-04-27T11:05:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-05-01T10:20:00+00:00",
+          "author": "y.park",
+          "notes": "Wear and dirt pass."
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-05-10T10:45:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v005": {
+          "status": "AVAILABLE",
+          "published": "2026-05-22T10:15:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-18T13:15:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-27T16:50:00+00:00",
+          "author": "s.dubois",
+          "notes": "Roughness response fixed."
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-05-10T19:00:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-05-21T18:00:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "groom": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-23T15:50:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-05-03T18:45:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-05-12T19:50:00+00:00",
+          "author": "k.tanaka",
+          "notes": "Blocking pass only."
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-05-17T22:30:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        }
+      }
+    },
+    "blendshape": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-25T14:30:00+00:00",
+          "author": "m.okafor",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-05-03T17:30:00+00:00",
+          "author": "m.okafor",
+          "notes": ""
+        },
+        "v003": {
+          "status": "AVAILABLE",
+          "published": "2026-05-07T17:15:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        }
+      }
+    },
+    "cloth": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-05-03T12:05:00+00:00",
+          "author": "r.silva",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-05-07T16:30:00+00:00",
+          "author": "r.silva",
+          "notes": ""
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-05-19T19:05:00+00:00",
+          "author": "r.silva",
+          "notes": ""
+        }
+      }
+    },
+    "anim": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-04-29T12:00:00+00:00",
+          "author": "c.obi",
+          "notes": "Splined, ready for review."
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-05-12T15:40:00+00:00",
+          "author": "c.obi",
+          "notes": "Blocking."
+        }
+      }
+    },
+    "cache": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-05-17T10:30:00+00:00",
+          "author": "j.rivera",
+          "notes": "Resim with new collisions."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-05-23T10:05:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-05-29T09:20:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

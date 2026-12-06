@@ -1,0 +1,40 @@
+{
+  "asset": "lightrig_int_station",
+  "name": "Station Light Rig",
+  "type": "lightrig",
+  "created": "2026-03-24T09:00:00+00:00",
+  "components": {
+    "hdri": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-03-24T10:40:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-04-04T14:05:00+00:00",
+          "author": "d.kim",
+          "notes": "Minor fixes."
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-04-14T19:30:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        }
+      }
+    },
+    "lights": {
+      "versions": {
+        "v001": {
+          "status": "PENDING",
+          "published": "2026-03-28T12:00:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

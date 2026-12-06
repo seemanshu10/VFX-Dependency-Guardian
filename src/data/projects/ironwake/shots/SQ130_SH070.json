@@ -1,0 +1,41 @@
+{
+  "shot": "SQ130_SH070",
+  "sequence": "SQ130",
+  "name": "SH070",
+  "build": "2026-07-05T02:45:00+00:00",
+  "author": "J.Kowalski",
+  "packages": {
+    "set_deck": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v003",
+      "proxy": "v002",
+      "lookdev": "v003"
+    },
+    "char_engineer": {
+      "model": "v004",
+      "rig": "v004",
+      "texture": "v005",
+      "shader": "v004",
+      "blendshape": "v003",
+      "cloth": "v003",
+      "anim": "v002",
+      "cache": "v003"
+    },
+    "prop_helmet": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v004"
+    },
+    "lightrig_int_bridge": {
+      "hdri": "v002",
+      "lights": "v001"
+    },
+    "prop_console": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v003",
+      "rig": "v002"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "shot": "SQ100_SH030",
+  "sequence": "SQ100",
+  "name": "SH030",
+  "build": "2026-06-28T07:00:00+00:00",
+  "author": "J.Kowalski",
+  "packages": {
+    "env_ocean": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v005",
+      "lookdev": "v002",
+      "layout": "v001",
+      "scatter": "v003"
+    },
+    "creature_leviathan": {
+      "model": "v002",
+      "rig": "v004",
+      "texture": "v003",
+      "shader": "v003",
+      "groom": "v002",
+      "muscle": "v001",
+      "anim": "v003"
+    },
+    "prop_helmet": {
+      "model": "v002",
+      "texture": "v001",
+      "shader": "v004"
+    },
+    "crowd_crew": {
+      "model": "v002",
+      "texture": "v003",
+      "shader": "v004",
+      "rig": "v003",
+      "agent": "v002"
+    },
+    "fx_explosion": {
+      "fx": "v002",
+      "cache": "v001"
+    },
+    "lightrig_ext_storm": {
+      "hdri": "v002",
+      "lights": "v004"
+    }
+  }
+}

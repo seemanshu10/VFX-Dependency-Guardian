@@ -1,0 +1,58 @@
+{
+  "asset": "lightrig_ext_dusk",
+  "name": "Dusk Light Rig",
+  "type": "lightrig",
+  "created": "2026-06-19T09:00:00+00:00",
+  "components": {
+    "hdri": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-19T14:45:00+00:00",
+          "author": "d.kim",
+          "notes": "Awaiting review."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-06-24T15:40:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-07-03T17:00:00+00:00",
+          "author": "d.kim",
+          "notes": "Awaiting review."
+        }
+      }
+    },
+    "lights": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-23T13:15:00+00:00",
+          "author": "g.rossi",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-07-02T15:45:00+00:00",
+          "author": "g.rossi",
+          "notes": "Supervisor feedback addressed."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-07-14T20:20:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        },
+        "v004": {
+          "status": "PENDING",
+          "published": "2026-07-22T18:20:00+00:00",
+          "author": "g.rossi",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

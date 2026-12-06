@@ -1,0 +1,162 @@
+{
+  "asset": "env_station_hub",
+  "name": "Station Hub",
+  "type": "environment",
+  "created": "2026-03-22T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-03-22T16:05:00+00:00",
+          "author": "a.chen",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-03-26T17:45:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-09T22:00:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-04-18T22:45:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v004": {
+          "status": "AVAILABLE",
+          "published": "2026-04-23T00:15:00+00:00",
+          "author": "s.dubois",
+          "notes": "UDIM resolution bumped to 8K."
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-03-24T14:30:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-05T17:50:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-04-16T18:50:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-04-25T15:05:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        }
+      }
+    },
+    "lookdev": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-03T12:20:00+00:00",
+          "author": "g.rossi",
+          "notes": "Turntable approved."
+        },
+        "v002": {
+          "status": "PENDING",
+          "published": "2026-04-17T15:40:00+00:00",
+          "author": "g.rossi",
+          "notes": "Turntable approved."
+        }
+      }
+    },
+    "layout": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-07T16:15:00+00:00",
+          "author": "v.singh",
+          "notes": "Camera-driven layout adjustments."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-18T13:30:00+00:00",
+          "author": "v.singh",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-04-24T16:30:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        },
+        "v004": {
+          "status": "AVAILABLE",
+          "published": "2026-05-03T17:40:00+00:00",
+          "author": "t.brandt",
+          "notes": "Set dressing update."
+        }
+      }
+    },
+    "scatter": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-11T17:50:00+00:00",
+          "author": "v.singh",
+          "notes": "Minor fixes."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-04-16T15:30:00+00:00",
+          "author": "v.singh",
+          "notes": "Awaiting review."
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-04-22T16:00:00+00:00",
+          "author": "v.singh",
+          "notes": ""
+        }
+      }
+    },
+    "proxy": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-15T12:15:00+00:00",
+          "author": "l.novak",
+          "notes": "Minor fixes."
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-04-20T14:45:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-04-27T15:15:00+00:00",
+          "author": "t.brandt",
+          "notes": "Supervisor feedback addressed."
+        }
+      }
+    }
+  }
+}

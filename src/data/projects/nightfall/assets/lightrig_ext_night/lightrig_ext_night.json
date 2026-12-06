@@ -1,0 +1,64 @@
+{
+  "asset": "lightrig_ext_night",
+  "name": "Exterior Night Light Rig",
+  "type": "lightrig",
+  "created": "2026-02-15T09:00:00+00:00",
+  "components": {
+    "hdri": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-02-15T10:00:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-02-20T11:00:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-02-24T10:05:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        }
+      }
+    },
+    "lights": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-02-17T12:40:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-02-26T15:30:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-03-11T17:40:00+00:00",
+          "author": "g.rossi",
+          "notes": "Supervisor feedback addressed."
+        },
+        "v004": {
+          "status": "AVAILABLE",
+          "published": "2026-03-25T17:20:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        },
+        "v005": {
+          "status": "APPROVED",
+          "published": "2026-04-01T18:15:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

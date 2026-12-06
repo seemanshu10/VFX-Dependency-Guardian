@@ -1,0 +1,70 @@
+{
+  "shot": "SQ110_SH010",
+  "sequence": "SQ110",
+  "name": "SH010",
+  "build": "2026-06-29T07:45:00+00:00",
+  "author": "S.Okoro",
+  "packages": {
+    "env_bridge": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v002",
+      "lookdev": "v001",
+      "layout": "v002",
+      "scatter": "v002"
+    },
+    "char_engineer": {
+      "model": "v004",
+      "rig": "v004",
+      "texture": "v005",
+      "shader": "v004",
+      "groom": "v004",
+      "blendshape": "v003",
+      "cloth": "v003",
+      "anim": "v002",
+      "cache": "v003"
+    },
+    "creature_leviathan": {
+      "model": "v002",
+      "rig": "v004",
+      "texture": "v003",
+      "shader": "v003",
+      "groom": "v002",
+      "muscle": "v001",
+      "anim": "v004",
+      "cache": "v001"
+    },
+    "char_captain": {
+      "model": "v001",
+      "rig": "v001",
+      "texture": "v001",
+      "shader": "v003",
+      "groom": "v004",
+      "blendshape": "v001",
+      "cloth": "v001",
+      "anim": "v004",
+      "cache": "v002"
+    },
+    "prop_helmet": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v004"
+    },
+    "fx_ocean_spray": {
+      "fx": "v002",
+      "cache": "v005"
+    },
+    "vehicle_submarine": {
+      "model": "v002",
+      "texture": "v004",
+      "shader": "v005",
+      "rig": "v004",
+      "lookdev": "v001",
+      "proxy": "v002"
+    },
+    "lightrig_int_bridge": {
+      "hdri": "v002",
+      "lights": "v001"
+    }
+  }
+}

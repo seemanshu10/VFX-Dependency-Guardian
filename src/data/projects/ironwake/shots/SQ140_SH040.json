@@ -1,0 +1,32 @@
+{
+  "shot": "SQ140_SH040",
+  "sequence": "SQ140",
+  "name": "SH040",
+  "build": "2026-07-04T16:00:00+00:00",
+  "author": "S.Okoro",
+  "packages": {
+    "env_ocean": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v005",
+      "lookdev": "v002",
+      "layout": "v002",
+      "scatter": "v003"
+    },
+    "char_pilot": {
+      "model": "v003",
+      "rig": "v003",
+      "texture": "v004",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v003",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v003"
+    },
+    "lightrig_ext_storm": {
+      "hdri": "v002",
+      "lights": "v004"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "shot": "SQ020_SH030",
+  "sequence": "SQ020",
+  "name": "SH030",
+  "build": "2026-04-14T23:30:00+00:00",
+  "author": "M.Lindqvist",
+  "packages": {
+    "env_jazz_club": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v003",
+      "lookdev": "v003",
+      "layout": "v002",
+      "scatter": "v002",
+      "proxy": "v001"
+    },
+    "char_singer": {
+      "model": "v001",
+      "rig": "v004",
+      "texture": "v004",
+      "shader": "v005",
+      "groom": "v004",
+      "blendshape": "v002",
+      "cloth": "v002",
+      "anim": "v005",
+      "cache": "v003"
+    },
+    "prop_fedora": {
+      "model": "v001",
+      "texture": "v003",
+      "rig": "v005"
+    },
+    "dmp_skyline": {
+      "painting": "v004",
+      "projection": "v005"
+    },
+    "lightrig_int_club": {
+      "hdri": "v003",
+      "lights": "v001"
+    }
+  }
+}

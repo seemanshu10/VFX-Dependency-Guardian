@@ -1,0 +1,47 @@
+{
+  "shot": "SQ250_SH010",
+  "sequence": "SQ250",
+  "name": "SH010",
+  "build": "2026-09-05T00:30:00+00:00",
+  "author": "L.Fontaine",
+  "packages": {
+    "env_village": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v002",
+      "lookdev": "v002",
+      "layout": "v001",
+      "scatter": "v001",
+      "proxy": "v002"
+    },
+    "char_ranger": {
+      "model": "v005",
+      "rig": "v001",
+      "texture": "v003",
+      "shader": "v003",
+      "groom": "v001",
+      "blendshape": "v003",
+      "cloth": "v002",
+      "anim": "v005",
+      "cache": "v005"
+    },
+    "prop_cart": {
+      "model": "v002",
+      "texture": "v002",
+      "shader": "v004",
+      "rig": "v001"
+    },
+    "fx_fire": {
+      "fx": "v001",
+      "cache": "v002"
+    },
+    "fx_mist": {
+      "fx": "v004",
+      "cache": "v005"
+    },
+    "lightrig_int_cave": {
+      "hdri": "v002",
+      "lights": "v002"
+    }
+  }
+}

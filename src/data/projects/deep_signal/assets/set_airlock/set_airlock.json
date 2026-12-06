@@ -1,0 +1,128 @@
+{
+  "asset": "set_airlock",
+  "name": "Airlock",
+  "type": "set",
+  "created": "2026-03-25T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-03-25T11:20:00+00:00",
+          "author": "f.weber",
+          "notes": "Client note: silhouette tweak."
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-03-29T08:20:00+00:00",
+          "author": "h.ito",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-03-26T16:05:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-04-05T17:50:00+00:00",
+          "author": "s.dubois",
+          "notes": "Colour matched to plate."
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-02T17:15:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-04-16T21:40:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-04-26T23:45:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "layout": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-04-03T15:40:00+00:00",
+          "author": "t.brandt",
+          "notes": "Set dressing update."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-04-12T15:20:00+00:00",
+          "author": "t.brandt",
+          "notes": "Set dressing update."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-04-22T19:20:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-05-02T21:30:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        }
+      }
+    },
+    "proxy": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-04-10T11:00:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        }
+      }
+    },
+    "lookdev": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-04-14T14:15:00+00:00",
+          "author": "g.rossi",
+          "notes": "Lighting response reworked."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-24T18:05:00+00:00",
+          "author": "g.rossi",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-04-28T18:20:00+00:00",
+          "author": "g.rossi",
+          "notes": ""
+        },
+        "v004": {
+          "status": "PENDING",
+          "published": "2026-05-04T17:50:00+00:00",
+          "author": "l.novak",
+          "notes": "Lighting response reworked."
+        }
+      }
+    }
+  }
+}

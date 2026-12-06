@@ -1,0 +1,69 @@
+{
+  "shot": "SQ230_SH080",
+  "sequence": "SQ230",
+  "name": "SH080",
+  "build": "2026-08-30T11:30:00+00:00",
+  "author": "H.Sato",
+  "packages": {
+    "env_river": {
+      "model": "v003",
+      "texture": "v003",
+      "shader": "v002",
+      "lookdev": "v003",
+      "layout": "v003",
+      "scatter": "v003",
+      "proxy": "v002"
+    },
+    "char_ranger": {
+      "model": "v005",
+      "rig": "v001",
+      "texture": "v003",
+      "shader": "v003",
+      "groom": "v001",
+      "blendshape": "v003",
+      "cloth": "v002",
+      "anim": "v005",
+      "cache": "v005"
+    },
+    "creature_wolf": {
+      "model": "v002",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v003",
+      "groom": "v003",
+      "muscle": "v001",
+      "anim": "v001",
+      "cache": "v002"
+    },
+    "prop_lantern": {
+      "model": "v003",
+      "texture": "v002",
+      "rig": "v001"
+    },
+    "fx_mist": {
+      "fx": "v004",
+      "cache": "v006"
+    },
+    "fx_fire": {
+      "fx": "v001",
+      "cache": "v002"
+    },
+    "veg_moss": {
+      "model": "v005",
+      "texture": "v004",
+      "shader": "v003",
+      "scatter": "v002"
+    },
+    "lightrig_int_cave": {
+      "hdri": "v002",
+      "lights": "v001"
+    },
+    "veg_fern": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v002",
+      "proxy": "v004",
+      "scatter": "v001"
+    }
+  }
+}

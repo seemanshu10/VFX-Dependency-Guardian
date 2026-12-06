@@ -1,0 +1,45 @@
+{
+  "shot": "SQ230_SH090",
+  "sequence": "SQ230",
+  "name": "SH090",
+  "build": "2026-08-29T15:00:00+00:00",
+  "author": "H.Sato",
+  "packages": {
+    "env_river": {
+      "model": "v003",
+      "texture": "v003",
+      "shader": "v002",
+      "lookdev": "v003",
+      "scatter": "v003",
+      "proxy": "v002"
+    },
+    "creature_dragon": {
+      "model": "v001",
+      "rig": "v001",
+      "texture": "v002",
+      "shader": "v002",
+      "groom": "v004",
+      "muscle": "v001",
+      "anim": "v003",
+      "cache": "v003"
+    },
+    "fx_fire": {
+      "fx": "v001",
+      "cache": "v002"
+    },
+    "fx_mist": {
+      "fx": "v004",
+      "cache": "v005"
+    },
+    "veg_moss": {
+      "model": "v005",
+      "texture": "v004",
+      "shader": "v003",
+      "scatter": "v002"
+    },
+    "lightrig_int_cave": {
+      "hdri": "v002",
+      "lights": "v002"
+    }
+  }
+}

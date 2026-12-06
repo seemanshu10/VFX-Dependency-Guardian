@@ -1,0 +1,70 @@
+{
+  "asset": "fx_mist",
+  "name": "Forest Mist",
+  "type": "fx",
+  "created": "2026-06-19T09:00:00+00:00",
+  "components": {
+    "fx": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-19T17:20:00+00:00",
+          "author": "p.nair",
+          "notes": "Denser look per supe note."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-06-30T17:40:00+00:00",
+          "author": "p.nair",
+          "notes": "Timing retimed to cut."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-07-04T19:50:00+00:00",
+          "author": "p.nair",
+          "notes": ""
+        },
+        "v004": {
+          "status": "PENDING",
+          "published": "2026-07-15T16:05:00+00:00",
+          "author": "r.silva",
+          "notes": ""
+        }
+      }
+    },
+    "cache": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-22T13:20:00+00:00",
+          "author": "j.rivera",
+          "notes": "Pulled from the show after a bad sim."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-07-01T14:15:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-07-13T12:50:00+00:00",
+          "author": "j.rivera",
+          "notes": "Resim with new collisions."
+        },
+        "v004": {
+          "status": "DEPRECATED",
+          "published": "2026-07-27T14:40:00+00:00",
+          "author": "j.rivera",
+          "notes": "Pulled from the show after a bad sim."
+        },
+        "v005": {
+          "status": "APPROVED",
+          "published": "2026-08-10T17:40:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

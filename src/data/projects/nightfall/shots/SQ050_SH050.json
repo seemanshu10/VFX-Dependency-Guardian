@@ -1,0 +1,45 @@
+{
+  "shot": "SQ050_SH050",
+  "sequence": "SQ050",
+  "name": "SH050",
+  "build": "2026-04-24T17:30:00+00:00",
+  "author": "T.Hanks",
+  "packages": {
+    "env_alley": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v003",
+      "lookdev": "v002",
+      "layout": "v003",
+      "scatter": "v002"
+    },
+    "char_singer": {
+      "model": "v001",
+      "rig": "v004",
+      "texture": "v004",
+      "shader": "v005",
+      "blendshape": "v002",
+      "cloth": "v002",
+      "anim": "v005",
+      "cache": "v003"
+    },
+    "prop_revolver": {
+      "model": "v002",
+      "texture": "v003",
+      "shader": "v002",
+      "rig": "v002"
+    },
+    "crowd_civilian": {
+      "model": "v003",
+      "texture": "v003",
+      "shader": "v002",
+      "rig": "v001",
+      "anim": "v002",
+      "agent": "v003"
+    },
+    "lightrig_ext_night": {
+      "hdri": "v001",
+      "lights": "v005"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "shot": "SQ030_SH070",
+  "sequence": "SQ030",
+  "name": "SH070",
+  "build": "2026-04-20T04:30:00+00:00",
+  "author": "R.Patel",
+  "packages": {
+    "env_rooftop": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v005",
+      "lookdev": "v003",
+      "layout": "v002",
+      "proxy": "v002"
+    },
+    "char_detective": {
+      "model": "v004",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v001",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v002"
+    },
+    "prop_revolver": {
+      "model": "v002",
+      "texture": "v003",
+      "rig": "v002"
+    },
+    "fx_muzzle_flash": {
+      "fx": "v001",
+      "cache": "v001"
+    },
+    "crowd_civilian": {
+      "model": "v003",
+      "texture": "v003",
+      "shader": "v001",
+      "rig": "v001",
+      "anim": "v002",
+      "agent": "v003"
+    },
+    "lightrig_ext_night": {
+      "hdri": "v003",
+      "lights": "v005"
+    }
+  }
+}

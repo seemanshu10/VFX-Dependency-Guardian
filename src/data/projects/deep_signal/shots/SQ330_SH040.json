@@ -1,0 +1,33 @@
+{
+  "shot": "SQ330_SH040",
+  "sequence": "SQ330",
+  "name": "SH040",
+  "build": "2026-06-09T02:15:00+00:00",
+  "author": "S.Okoro",
+  "packages": {
+    "env_station_hub": {
+      "model": "v001",
+      "texture": "v004",
+      "shader": "v004",
+      "lookdev": "v002",
+      "layout": "v004",
+      "scatter": "v003",
+      "proxy": "v003"
+    },
+    "char_android": {
+      "model": "v001",
+      "rig": "v003",
+      "texture": "v003",
+      "shader": "v005",
+      "groom": "v002",
+      "blendshape": "v003",
+      "cloth": "v004",
+      "anim": "v005",
+      "cache": "v003"
+    },
+    "lightrig_int_station": {
+      "hdri": "v003",
+      "lights": "v001"
+    }
+  }
+}

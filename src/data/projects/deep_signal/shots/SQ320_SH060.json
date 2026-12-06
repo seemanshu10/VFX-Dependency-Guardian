@@ -1,0 +1,43 @@
+{
+  "shot": "SQ320_SH060",
+  "sequence": "SQ320",
+  "name": "SH060",
+  "build": "2026-06-05T12:15:00+00:00",
+  "author": "S.Okoro",
+  "packages": {
+    "set_airlock": {
+      "model": "v002",
+      "texture": "v002",
+      "shader": "v003",
+      "layout": "v004",
+      "proxy": "v001",
+      "lookdev": "v004"
+    },
+    "char_commander": {
+      "model": "v002",
+      "rig": "v002",
+      "shader": "v002",
+      "groom": "v002",
+      "blendshape": "v005",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v004"
+    },
+    "prop_spacesuit": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v003",
+      "rig": "v001"
+    },
+    "prop_tablet": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v003",
+      "rig": "v003"
+    },
+    "lightrig_ext_lunar": {
+      "hdri": "v002",
+      "lights": "v002"
+    }
+  }
+}

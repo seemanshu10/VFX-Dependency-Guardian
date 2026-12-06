@@ -1,0 +1,60 @@
+{
+  "shot": "SQ300_SH060",
+  "sequence": "SQ300",
+  "name": "SH060",
+  "build": "2026-06-03T05:30:00+00:00",
+  "author": "M.Lindqvist",
+  "packages": {
+    "env_station_hub": {
+      "model": "v001",
+      "texture": "v004",
+      "shader": "v004",
+      "lookdev": "v002",
+      "layout": "v004",
+      "scatter": "v003",
+      "proxy": "v003"
+    },
+    "char_scientist": {
+      "model": "v002",
+      "rig": "v004",
+      "texture": "v002",
+      "shader": "v002",
+      "groom": "v003",
+      "blendshape": "v002",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v001"
+    },
+    "char_commander": {
+      "model": "v002",
+      "rig": "v002",
+      "texture": "v003",
+      "shader": "v002",
+      "groom": "v002",
+      "blendshape": "v005",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v004"
+    },
+    "char_android": {
+      "model": "v001",
+      "rig": "v003",
+      "texture": "v003",
+      "shader": "v005",
+      "groom": "v002",
+      "blendshape": "v003",
+      "anim": "v005",
+      "cache": "v003"
+    },
+    "prop_spacesuit": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v003",
+      "rig": "v001"
+    },
+    "lightrig_ext_lunar": {
+      "hdri": "v002",
+      "lights": "v003"
+    }
+  }
+}

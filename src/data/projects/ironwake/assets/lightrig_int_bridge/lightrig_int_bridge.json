@@ -1,0 +1,34 @@
+{
+  "asset": "lightrig_int_bridge",
+  "name": "Bridge Light Rig",
+  "type": "lightrig",
+  "created": "2026-04-07T09:00:00+00:00",
+  "components": {
+    "hdri": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-07T17:00:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        },
+        "v002": {
+          "status": "PENDING",
+          "published": "2026-04-21T22:45:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        }
+      }
+    },
+    "lights": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-08T11:00:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

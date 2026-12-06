@@ -1,0 +1,58 @@
+{
+  "asset": "fx_dust",
+  "name": "Lunar Dust",
+  "type": "fx",
+  "created": "2026-03-22T09:00:00+00:00",
+  "components": {
+    "fx": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-03-22T12:30:00+00:00",
+          "author": "r.silva",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-03-28T12:30:00+00:00",
+          "author": "p.nair",
+          "notes": "Denser look per supe note."
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-04-11T17:40:00+00:00",
+          "author": "p.nair",
+          "notes": ""
+        }
+      }
+    },
+    "cache": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-03-23T13:00:00+00:00",
+          "author": "j.rivera",
+          "notes": "Resim with new collisions."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-03-31T13:20:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-04-11T11:45:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-04-19T14:30:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

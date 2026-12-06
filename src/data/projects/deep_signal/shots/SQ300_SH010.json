@@ -1,0 +1,38 @@
+{
+  "shot": "SQ300_SH010",
+  "sequence": "SQ300",
+  "name": "SH010",
+  "build": "2026-06-01T18:00:00+00:00",
+  "author": "S.Okoro",
+  "packages": {
+    "env_station_hub": {
+      "model": "v001",
+      "texture": "v004",
+      "shader": "v004",
+      "lookdev": "v002",
+      "layout": "v004",
+      "proxy": "v003"
+    },
+    "char_scientist": {
+      "model": "v002",
+      "rig": "v004",
+      "texture": "v002",
+      "shader": "v002",
+      "groom": "v003",
+      "blendshape": "v002",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v001"
+    },
+    "prop_tablet": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v003",
+      "rig": "v003"
+    },
+    "lightrig_ext_lunar": {
+      "hdri": "v002",
+      "lights": "v003"
+    }
+  }
+}

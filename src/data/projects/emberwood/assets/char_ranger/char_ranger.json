@@ -1,0 +1,212 @@
+{
+  "asset": "char_ranger",
+  "name": "Ranger Elin",
+  "type": "character",
+  "created": "2026-06-20T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-06-20T14:05:00+00:00",
+          "author": "f.weber",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-07-03T15:45:00+00:00",
+          "author": "f.weber",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-07-09T12:40:00+00:00",
+          "author": "f.weber",
+          "notes": "Client note: silhouette tweak."
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-07-22T14:00:00+00:00",
+          "author": "h.ito",
+          "notes": ""
+        },
+        "v005": {
+          "status": "APPROVED",
+          "published": "2026-08-03T17:40:00+00:00",
+          "author": "a.chen",
+          "notes": "Hero closeup detail pass."
+        }
+      }
+    },
+    "rig": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-23T13:20:00+00:00",
+          "author": "b.costa",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-26T13:50:00+00:00",
+          "author": "s.dubois",
+          "notes": "Wear and dirt pass."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-07-03T14:05:00+00:00",
+          "author": "s.dubois",
+          "notes": "Colour matched to plate."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-07-11T14:05:00+00:00",
+          "author": "s.dubois",
+          "notes": "Wear and dirt pass."
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-26T15:15:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-07-02T15:40:00+00:00",
+          "author": "y.park",
+          "notes": "SSS tuned for closeups."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-07-07T12:05:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        }
+      }
+    },
+    "groom": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-28T14:30:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        }
+      }
+    },
+    "blendshape": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-07-05T14:00:00+00:00",
+          "author": "m.okafor",
+          "notes": "Supervisor feedback addressed."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-07-18T18:40:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-08-01T20:50:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        }
+      }
+    },
+    "cloth": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-07-08T09:40:00+00:00",
+          "author": "r.silva",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-07-21T07:20:00+00:00",
+          "author": "r.silva",
+          "notes": ""
+        }
+      }
+    },
+    "anim": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-06-27T10:05:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-07-08T10:40:00+00:00",
+          "author": "c.obi",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-07-12T09:05:00+00:00",
+          "author": "c.obi",
+          "notes": ""
+        },
+        "v004": {
+          "status": "AVAILABLE",
+          "published": "2026-07-24T07:00:00+00:00",
+          "author": "n.haddad",
+          "notes": "Blocking."
+        },
+        "v005": {
+          "status": "PENDING",
+          "published": "2026-08-04T08:50:00+00:00",
+          "author": "c.obi",
+          "notes": ""
+        }
+      }
+    },
+    "cache": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-07-06T10:20:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-07-11T09:30:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-07-20T08:50:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        },
+        "v004": {
+          "status": "APPROVED",
+          "published": "2026-07-25T05:30:00+00:00",
+          "author": "n.haddad",
+          "notes": "Pulled from the show after a bad sim."
+        },
+        "v005": {
+          "status": "APPROVED",
+          "published": "2026-08-06T05:50:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

@@ -38,6 +38,46 @@ This project is also my way of learning and showing how I approach pipeline prob
 
 ---
 
+## Feature walkthrough
+
+### Assets and shots
+Switch between checking assets and checking shots.
+
+![Switching between Assets and Shots modes](docs/gifs/01_validation_modes.gif)
+
+### Dependency details
+Click any row to see each component's current and expected version, and a plain-text report.
+
+![Details panel showing dependency checks for the selected item](docs/gifs/02_details_panel.gif)
+
+### Switching projects
+Every folder under `src/data/projects/` shows up in the project dropdown.
+
+![Switching between projects](docs/gifs/03_project_switching.gif)
+
+### Filtering
+Filter assets by type, or shots by sequence. The summary bar updates to match.
+
+![Filtering by asset type and by sequence](docs/gifs/04_filtering.gif)
+
+### Search
+Find an asset or shot by typing part of its name.
+
+![Searching the results table](docs/gifs/05_search.gif)
+
+### Sorting
+Click a column header to sort the results.
+
+![Sorting the results by issues, status and type](docs/gifs/06_sorting.gif)
+
+### Exporting a report
+Export a validation report for all rows, or only the ones you tick.
+
+![Exporting a validation report for selected assets](docs/gifs/07_export_report.gif)
+
+
+---
+
 ## Validation results
 
 | Result     | Meaning |

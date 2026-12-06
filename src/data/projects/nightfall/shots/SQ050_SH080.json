@@ -1,0 +1,57 @@
+{
+  "shot": "SQ050_SH080",
+  "sequence": "SQ050",
+  "name": "SH080",
+  "build": "2026-04-24T12:45:00+00:00",
+  "author": "R.Patel",
+  "packages": {
+    "env_alley": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v003",
+      "lookdev": "v002",
+      "layout": "v003",
+      "scatter": "v002",
+      "proxy": "v002"
+    },
+    "char_detective": {
+      "model": "v004",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v002",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v002"
+    },
+    "char_officer": {
+      "model": "v002",
+      "rig": "v003",
+      "texture": "v002",
+      "shader": "v003",
+      "groom": "v002",
+      "blendshape": "v002",
+      "cloth": "v004",
+      "anim": "v001",
+      "cache": "v001"
+    },
+    "prop_revolver": {
+      "model": "v002",
+      "texture": "v003",
+      "shader": "v002",
+      "rig": "v002",
+      "legacy_cache": "v001"
+    },
+    "prop_microphone": {
+      "model": "v002",
+      "texture": "v004",
+      "shader": "v001",
+      "rig": "v002"
+    },
+    "lightrig_ext_night": {
+      "hdri": "v003",
+      "lights": "v005"
+    }
+  }
+}

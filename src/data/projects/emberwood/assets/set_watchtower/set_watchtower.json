@@ -1,0 +1,122 @@
+{
+  "asset": "set_watchtower",
+  "name": "Watchtower",
+  "type": "set",
+  "created": "2026-06-18T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-18T09:15:00+00:00",
+          "author": "h.ito",
+          "notes": "Hero closeup detail pass."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-06-29T07:15:00+00:00",
+          "author": "h.ito",
+          "notes": "Topology cleanup for deformation."
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-07-11T12:05:00+00:00",
+          "author": "a.chen",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-06-20T10:40:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-06-30T10:20:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-07-09T08:05:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-22T15:40:00+00:00",
+          "author": "s.dubois",
+          "notes": "Roughness response fixed."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-06-27T18:05:00+00:00",
+          "author": "y.park",
+          "notes": "Roughness response fixed."
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-07-04T21:30:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        }
+      }
+    },
+    "layout": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-27T12:45:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-07-01T17:50:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-07-15T19:20:00+00:00",
+          "author": "v.singh",
+          "notes": ""
+        },
+        "v004": {
+          "status": "PENDING",
+          "published": "2026-07-29T21:30:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        }
+      }
+    },
+    "proxy": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-26T15:05:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        }
+      }
+    },
+    "lookdev": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-23T12:40:00+00:00",
+          "author": "g.rossi",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

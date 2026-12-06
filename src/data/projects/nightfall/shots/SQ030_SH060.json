@@ -1,0 +1,42 @@
+{
+  "shot": "SQ030_SH060",
+  "sequence": "SQ030",
+  "name": "SH060",
+  "build": "2026-04-16T20:00:00+00:00",
+  "author": "T.Hanks",
+  "packages": {
+    "env_rooftop": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v005",
+      "lookdev": "v003",
+      "layout": "v002",
+      "proxy": "v002"
+    },
+    "char_mobster": {
+      "model": "v004",
+      "rig": "v003",
+      "texture": "v004",
+      "shader": "v003",
+      "groom": "v001",
+      "blendshape": "v004",
+      "cloth": "v003",
+      "anim": "v003",
+      "cache": "v002"
+    },
+    "char_detective": {
+      "model": "v004",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v002",
+      "groom": "v001",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v002"
+    },
+    "lightrig_ext_night": {
+      "hdri": "v003",
+      "lights": "v005"
+    }
+  }
+}

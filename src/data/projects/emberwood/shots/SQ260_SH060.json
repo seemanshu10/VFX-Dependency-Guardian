@@ -1,0 +1,49 @@
+{
+  "shot": "SQ260_SH060",
+  "sequence": "SQ260",
+  "name": "SH060",
+  "build": "2026-09-07T13:15:00+00:00",
+  "author": "L.Fontaine",
+  "packages": {
+    "env_cave": {
+      "model": "v001",
+      "texture": "v004",
+      "shader": "v003",
+      "lookdev": "v002",
+      "layout": "v002",
+      "scatter": "v002",
+      "proxy": "v003"
+    },
+    "char_ranger": {
+      "model": "v005",
+      "rig": "v001",
+      "texture": "v003",
+      "shader": "v003",
+      "groom": "v001",
+      "blendshape": "v003",
+      "cloth": "v002",
+      "anim": "v005",
+      "cache": "v005"
+    },
+    "prop_lantern": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v001",
+      "rig": "v001"
+    },
+    "prop_cart": {
+      "model": "v002",
+      "texture": "v001",
+      "shader": "v004",
+      "rig": "v001"
+    },
+    "fx_fire": {
+      "fx": "v001",
+      "cache": "v002"
+    },
+    "lightrig_ext_dusk": {
+      "hdri": "v003",
+      "lights": "v004"
+    }
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "asset": "char_scientist",
+  "name": "Dr. Moreau",
+  "type": "character",
+  "created": "2026-03-15T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-03-15T15:50:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-03-25T13:50:00+00:00",
+          "author": "l.novak",
+          "notes": "Client note: silhouette tweak."
+        }
+      }
+    },
+    "rig": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-03-19T10:00:00+00:00",
+          "author": "b.costa",
+          "notes": "Space switching added."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-04-01T08:40:00+00:00",
+          "author": "m.okafor",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-04-13T09:00:00+00:00",
+          "author": "b.costa",
+          "notes": ""
+        },
+        "v004": {
+          "status": "PENDING",
+          "published": "2026-04-25T10:15:00+00:00",
+          "author": "b.costa",
+          "notes": "Rebuilt on latest model."
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-03-17T11:50:00+00:00",
+          "author": "y.park",
+          "notes": "UDIM resolution bumped to 8K."
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-03-22T12:30:00+00:00",
+          "author": "s.dubois",
+          "notes": "Colour matched to plate."
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-03-21T12:45:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "PENDING",
+          "published": "2026-03-28T09:00:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        }
+      }
+    },
+    "groom": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-03-19T10:15:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-03-26T08:00:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-04-09T06:40:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        }
+      }
+    },
+    "blendshape": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-03-20T15:50:00+00:00",
+          "author": "m.okafor",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-03-30T12:30:00+00:00",
+          "author": "k.tanaka",
+          "notes": ""
+        }
+      }
+    },
+    "cloth": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-03-27T11:15:00+00:00",
+          "author": "r.silva",
+          "notes": "Wind setup added."
+        }
+      }
+    },
+    "anim": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-12T13:15:00+00:00",
+          "author": "j.rivera",
+          "notes": "Splined, ready for review."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-17T14:40:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-04-30T15:05:00+00:00",
+          "author": "n.haddad",
+          "notes": "Client notes addressed."
+        }
+      }
+    },
+    "cache": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-03-23T13:05:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

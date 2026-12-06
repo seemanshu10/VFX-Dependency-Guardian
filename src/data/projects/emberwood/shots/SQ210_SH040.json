@@ -1,0 +1,46 @@
+{
+  "shot": "SQ210_SH040",
+  "sequence": "SQ210",
+  "name": "SH040",
+  "build": "2026-08-26T21:15:00+00:00",
+  "author": "R.Patel",
+  "packages": {
+    "env_village": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v002",
+      "lookdev": "v002",
+      "layout": "v001",
+      "scatter": "v001",
+      "proxy": "v002"
+    },
+    "creature_owl": {
+      "model": "v002",
+      "rig": "v002",
+      "texture": "v005",
+      "shader": "v003",
+      "groom": "v003",
+      "muscle": "v002",
+      "anim": "v001",
+      "cache": "v001"
+    },
+    "fx_mist": {
+      "fx": "v004",
+      "cache": "v005"
+    },
+    "veg_pine": {
+      "model": "v002",
+      "texture": "v003",
+      "shader": "v002",
+      "proxy": "v004"
+    },
+    "fx_embers": {
+      "fx": "v001",
+      "cache": "v003"
+    },
+    "lightrig_int_cave": {
+      "hdri": "v002",
+      "lights": "v002"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "asset": "dmp_mountains",
+  "name": "Mountain Range DMP",
+  "type": "matte_painting",
+  "created": "2026-06-04T09:00:00+00:00",
+  "components": {
+    "painting": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-04T09:50:00+00:00",
+          "author": "e.moreau",
+          "notes": ""
+        },
+        "v002": {
+          "status": "PENDING",
+          "published": "2026-06-17T06:15:00+00:00",
+          "author": "e.moreau",
+          "notes": "Sky relight."
+        }
+      }
+    },
+    "projection": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-07T12:30:00+00:00",
+          "author": "e.moreau",
+          "notes": "Minor fixes."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-06-11T10:45:00+00:00",
+          "author": "e.moreau",
+          "notes": ""
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-06-24T09:45:00+00:00",
+          "author": "e.moreau",
+          "notes": "Supervisor feedback addressed."
+        }
+      }
+    }
+  }
+}

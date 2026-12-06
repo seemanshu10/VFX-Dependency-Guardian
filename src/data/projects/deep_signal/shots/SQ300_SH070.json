@@ -1,0 +1,60 @@
+{
+  "shot": "SQ300_SH070",
+  "sequence": "SQ300",
+  "name": "SH070",
+  "build": "2026-06-03T06:00:00+00:00",
+  "author": "M.Lindqvist",
+  "packages": {
+    "env_station_hub": {
+      "model": "v001",
+      "texture": "v004",
+      "shader": "v004",
+      "lookdev": "v002",
+      "layout": "v004",
+      "scatter": "v003",
+      "proxy": "v003"
+    },
+    "char_android": {
+      "model": "v001",
+      "rig": "v003",
+      "shader": "v005",
+      "groom": "v002",
+      "blendshape": "v003",
+      "cloth": "v004",
+      "anim": "v005",
+      "cache": "v003"
+    },
+    "prop_tablet": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v003",
+      "rig": "v003"
+    },
+    "prop_spacesuit": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v003",
+      "rig": "v001"
+    },
+    "fx_dust": {
+      "fx": "v003",
+      "cache": "v004"
+    },
+    "dmp_earthrise": {
+      "painting": "v005",
+      "projection": "v003"
+    },
+    "vehicle_station_pod": {
+      "model": "v002",
+      "texture": "v001",
+      "shader": "v001",
+      "rig": "v003",
+      "lookdev": "v003",
+      "proxy": "v004"
+    },
+    "lightrig_ext_lunar": {
+      "hdri": "v002",
+      "lights": "v003"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "shot": "SQ130_SH050",
+  "sequence": "SQ130",
+  "name": "SH050",
+  "build": "2026-07-01T12:30:00+00:00",
+  "author": "J.Kowalski",
+  "packages": {
+    "set_deck": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v003",
+      "layout": "v004",
+      "lookdev": "v003"
+    },
+    "char_engineer": {
+      "model": "v004",
+      "rig": "v004",
+      "texture": "v005",
+      "shader": "v004",
+      "groom": "v004",
+      "blendshape": "v003",
+      "cloth": "v003",
+      "anim": "v002",
+      "cache": "v003"
+    },
+    "prop_rifle": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v001"
+    },
+    "prop_helmet": {
+      "model": "v003",
+      "texture": "v001",
+      "shader": "v004",
+      "rig": "v002"
+    },
+    "lightrig_int_bridge": {
+      "hdri": "v002",
+      "lights": "v001"
+    }
+  }
+}

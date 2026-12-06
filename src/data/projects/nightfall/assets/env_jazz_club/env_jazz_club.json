@@ -1,0 +1,120 @@
+{
+  "asset": "env_jazz_club",
+  "name": "Jazz Club Interior",
+  "type": "environment",
+  "created": "2026-02-13T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-02-13T12:05:00+00:00",
+          "author": "f.weber",
+          "notes": "UVs relaid for UDIMs."
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-02-16T13:45:00+00:00",
+          "author": "s.dubois",
+          "notes": "Wear and dirt pass."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-02-27T12:40:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-02-19T16:05:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-02-24T19:30:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-03-05T20:30:00+00:00",
+          "author": "y.park",
+          "notes": "Roughness response fixed."
+        }
+      }
+    },
+    "lookdev": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-02-25T15:00:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-03-02T12:45:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-03-10T10:00:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        }
+      }
+    },
+    "layout": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-03-01T13:30:00+00:00",
+          "author": "t.brandt",
+          "notes": "Set dressing update."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-03-09T13:45:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        }
+      }
+    },
+    "scatter": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-02-18T15:40:00+00:00",
+          "author": "v.singh",
+          "notes": ""
+        },
+        "v002": {
+          "status": "PENDING",
+          "published": "2026-02-27T13:45:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        }
+      }
+    },
+    "proxy": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-03-09T17:50:00+00:00",
+          "author": "l.novak",
+          "notes": "Supervisor feedback addressed."
+        }
+      }
+    }
+  }
+}

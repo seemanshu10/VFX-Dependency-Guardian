@@ -1,0 +1,63 @@
+{
+  "shot": "SQ040_SH010",
+  "sequence": "SQ040",
+  "name": "SH010",
+  "build": "2026-04-19T16:45:00+00:00",
+  "author": "T.Hanks",
+  "packages": {
+    "env_docks": {
+      "model": "v004",
+      "texture": "v001",
+      "shader": "v005",
+      "lookdev": "v002",
+      "layout": "v002",
+      "scatter": "v003",
+      "proxy": "v001"
+    },
+    "char_detective": {
+      "model": "v004",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v002",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v002"
+    },
+    "char_singer": {
+      "model": "v001",
+      "rig": "v004",
+      "texture": "v004",
+      "shader": "v005",
+      "groom": "v004",
+      "blendshape": "v002",
+      "cloth": "v002",
+      "anim": "v005",
+      "cache": "v003"
+    },
+    "crowd_civilian": {
+      "model": "v003",
+      "texture": "v003",
+      "shader": "v002",
+      "rig": "v001",
+      "anim": "v002"
+    },
+    "vehicle_police_car": {
+      "model": "v001",
+      "texture": "v003",
+      "shader": "v001",
+      "rig": "v001",
+      "lookdev": "v003",
+      "proxy": "v001"
+    },
+    "dmp_skyline": {
+      "painting": "v004",
+      "projection": "v005"
+    },
+    "lightrig_int_club": {
+      "hdri": "v003",
+      "lights": "v001"
+    }
+  }
+}

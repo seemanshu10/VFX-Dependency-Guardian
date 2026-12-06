@@ -1,0 +1,59 @@
+{
+  "shot": "SQ030_SH040",
+  "sequence": "SQ030",
+  "name": "SH040",
+  "build": "2026-04-16T12:30:00+00:00",
+  "author": "M.Lindqvist",
+  "packages": {
+    "env_rooftop": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v005",
+      "lookdev": "v003",
+      "layout": "v002",
+      "scatter": "v002"
+    },
+    "char_detective": {
+      "model": "v004",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v002",
+      "blendshape": "v002",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v002"
+    },
+    "char_mobster": {
+      "model": "v004",
+      "rig": "v003",
+      "texture": "v004",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v004",
+      "cloth": "v003",
+      "anim": "v003",
+      "cache": "v002"
+    },
+    "prop_revolver": {
+      "model": "v002",
+      "texture": "v003",
+      "shader": "v002",
+      "rig": "v002"
+    },
+    "fx_muzzle_flash": {
+      "fx": "v001",
+      "cache": "v002"
+    },
+    "crowd_civilian": {
+      "model": "v003",
+      "texture": "v003",
+      "shader": "v002",
+      "anim": "v002",
+      "agent": "v003"
+    },
+    "lightrig_ext_night": {
+      "hdri": "v003",
+      "lights": "v005"
+    }
+  }
+}

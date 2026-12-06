@@ -1,0 +1,37 @@
+{
+  "shot": "SQ220_SH010",
+  "sequence": "SQ220",
+  "name": "SH010",
+  "build": "2026-08-24T18:00:00+00:00",
+  "author": "K.Adeyemi",
+  "packages": {
+    "env_cave": {
+      "model": "v001",
+      "texture": "v004",
+      "shader": "v003",
+      "lookdev": "v002",
+      "layout": "v001",
+      "scatter": "v002",
+      "proxy": "v003"
+    },
+    "creature_dragon": {
+      "model": "v001",
+      "rig": "v001",
+      "texture": "v002",
+      "shader": "v002",
+      "groom": "v004",
+      "muscle": "v001",
+      "anim": "v001",
+      "cache": "v003"
+    },
+    "prop_bow": {
+      "model": "v002",
+      "texture": "v001",
+      "rig": "v002"
+    },
+    "lightrig_ext_dusk": {
+      "hdri": "v002",
+      "lights": "v004"
+    }
+  }
+}

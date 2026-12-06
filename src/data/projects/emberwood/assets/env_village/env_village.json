@@ -1,0 +1,102 @@
+{
+  "asset": "env_village",
+  "name": "Hillside Village",
+  "type": "environment",
+  "created": "2026-06-21T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-21T11:45:00+00:00",
+          "author": "f.weber",
+          "notes": "UVs relaid for UDIMs."
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-24T12:30:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-07-02T11:20:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-27T11:45:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-07-08T11:40:00+00:00",
+          "author": "s.dubois",
+          "notes": "Built on a local shader upstream that was never published."
+        }
+      }
+    },
+    "lookdev": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-24T11:45:00+00:00",
+          "author": "g.rossi",
+          "notes": "Turntable approved."
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-07-06T08:30:00+00:00",
+          "author": "l.novak",
+          "notes": "Turntable approved."
+        }
+      }
+    },
+    "layout": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-07-03T14:30:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        }
+      }
+    },
+    "scatter": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-07-11T15:45:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        }
+      }
+    },
+    "proxy": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-27T10:05:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v002": {
+          "status": "PENDING",
+          "published": "2026-07-04T15:50:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

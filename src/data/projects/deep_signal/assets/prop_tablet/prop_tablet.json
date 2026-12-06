@@ -1,0 +1,84 @@
+{
+  "asset": "prop_tablet",
+  "name": "Data Tablet",
+  "type": "prop",
+  "created": "2026-03-15T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-03-15T14:50:00+00:00",
+          "author": "a.chen",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-03-24T18:30:00+00:00",
+          "author": "f.weber",
+          "notes": "Topology cleanup for deformation."
+        },
+        "v003": {
+          "status": "AVAILABLE",
+          "published": "2026-03-29T20:00:00+00:00",
+          "author": "h.ito",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "PENDING",
+          "published": "2026-03-19T17:50:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-03-21T11:00:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-03-30T16:20:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-04-10T21:40:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        }
+      }
+    },
+    "rig": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-03-27T14:30:00+00:00",
+          "author": "b.costa",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-09T12:20:00+00:00",
+          "author": "m.okafor",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-04-19T15:50:00+00:00",
+          "author": "m.okafor",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

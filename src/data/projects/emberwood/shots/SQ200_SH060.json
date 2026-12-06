@@ -1,0 +1,44 @@
+{
+  "shot": "SQ200_SH060",
+  "sequence": "SQ200",
+  "name": "SH060",
+  "build": "2026-08-23T22:45:00+00:00",
+  "author": "R.Patel",
+  "packages": {
+    "env_forest": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v003",
+      "lookdev": "v004",
+      "scatter": "v001",
+      "proxy": "v005"
+    },
+    "creature_wolf": {
+      "model": "v002",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v003",
+      "groom": "v003",
+      "muscle": "v001",
+      "anim": "v001",
+      "cache": "v002"
+    },
+    "veg_moss": {
+      "model": "v005",
+      "texture": "v004",
+      "shader": "v003",
+      "scatter": "v002"
+    },
+    "veg_pine": {
+      "model": "v002",
+      "texture": "v003",
+      "shader": "v002",
+      "proxy": "v004",
+      "scatter": "v002"
+    },
+    "lightrig_ext_dusk": {
+      "hdri": "v003",
+      "lights": "v004"
+    }
+  }
+}

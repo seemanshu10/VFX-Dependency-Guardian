@@ -1,0 +1,58 @@
+{
+  "asset": "fx_ocean_spray",
+  "name": "Ocean Spray",
+  "type": "fx",
+  "created": "2026-04-24T09:00:00+00:00",
+  "components": {
+    "fx": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-24T14:05:00+00:00",
+          "author": "r.silva",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-04-28T11:15:00+00:00",
+          "author": "p.nair",
+          "notes": ""
+        }
+      }
+    },
+    "cache": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-25T17:05:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-05-03T22:50:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-05-12T20:40:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        },
+        "v004": {
+          "status": "DEPRECATED",
+          "published": "2026-05-24T00:45:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        },
+        "v005": {
+          "status": "APPROVED",
+          "published": "2026-06-05T03:30:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

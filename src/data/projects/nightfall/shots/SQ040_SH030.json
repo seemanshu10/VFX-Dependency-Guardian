@@ -1,0 +1,41 @@
+{
+  "shot": "SQ040_SH030",
+  "sequence": "SQ040",
+  "name": "SH030",
+  "build": "2026-04-19T08:30:00+00:00",
+  "author": "M.Lindqvist",
+  "packages": {
+    "env_docks": {
+      "model": "v004",
+      "texture": "v001",
+      "shader": "v005",
+      "layout": "v002",
+      "scatter": "v004",
+      "proxy": "v001"
+    },
+    "char_singer": {
+      "model": "v001",
+      "rig": "v004",
+      "shader": "v005",
+      "groom": "v004",
+      "blendshape": "v002",
+      "cloth": "v002",
+      "anim": "v005",
+      "cache": "v003"
+    },
+    "char_detective": {
+      "model": "v004",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v002",
+      "cloth": "v001",
+      "anim": "v003"
+    },
+    "lightrig_int_club": {
+      "hdri": "v003",
+      "lights": "v001"
+    }
+  }
+}

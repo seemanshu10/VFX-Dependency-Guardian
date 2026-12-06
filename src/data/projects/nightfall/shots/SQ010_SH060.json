@@ -1,0 +1,42 @@
+{
+  "shot": "SQ010_SH060",
+  "sequence": "SQ010",
+  "name": "SH060",
+  "build": "2026-04-15T02:00:00+00:00",
+  "author": "R.Patel",
+  "packages": {
+    "env_alley": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v003",
+      "layout": "v003",
+      "scatter": "v002",
+      "proxy": "v002"
+    },
+    "char_singer": {
+      "model": "v001",
+      "rig": "v004",
+      "texture": "v004",
+      "shader": "v005",
+      "groom": "v004",
+      "blendshape": "v002",
+      "cloth": "v002",
+      "anim": "v005",
+      "cache": "v003"
+    },
+    "char_officer": {
+      "model": "v002",
+      "rig": "v003",
+      "texture": "v002",
+      "groom": "v002",
+      "blendshape": "v002",
+      "cloth": "v004",
+      "anim": "v001",
+      "cache": "v001"
+    },
+    "lightrig_ext_night": {
+      "hdri": "v003",
+      "lights": "v005"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "asset": "fx_explosion",
+  "name": "Hull Explosion",
+  "type": "fx",
+  "created": "2026-04-11T09:00:00+00:00",
+  "components": {
+    "fx": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-11T14:00:00+00:00",
+          "author": "p.nair",
+          "notes": "Timing retimed to cut."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-04-21T13:05:00+00:00",
+          "author": "r.silva",
+          "notes": "Denser look per supe note."
+        }
+      }
+    },
+    "cache": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-14T09:20:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

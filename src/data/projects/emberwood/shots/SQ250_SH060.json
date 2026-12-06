@@ -1,0 +1,38 @@
+{
+  "shot": "SQ250_SH060",
+  "sequence": "SQ250",
+  "name": "SH060",
+  "build": "2026-08-29T13:15:00+00:00",
+  "author": "R.Patel",
+  "packages": {
+    "env_village": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v002",
+      "lookdev": "v002",
+      "layout": "v001",
+      "scatter": "v001",
+      "proxy": "v002"
+    },
+    "char_ranger": {
+      "model": "v005",
+      "rig": "v001",
+      "texture": "v003",
+      "shader": "v003",
+      "groom": "v001",
+      "blendshape": "v003",
+      "cloth": "v002",
+      "anim": "v005",
+      "cache": "v005"
+    },
+    "prop_lantern": {
+      "model": "v003",
+      "texture": "v002",
+      "rig": "v002"
+    },
+    "lightrig_int_cave": {
+      "hdri": "v002",
+      "lights": "v002"
+    }
+  }
+}

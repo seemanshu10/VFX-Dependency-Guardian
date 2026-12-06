@@ -1,0 +1,42 @@
+{
+  "shot": "SQ300_SH040",
+  "sequence": "SQ300",
+  "name": "SH040",
+  "build": "2026-06-02T21:15:00+00:00",
+  "author": "M.Lindqvist",
+  "packages": {
+    "env_station_hub": {
+      "model": "v001",
+      "texture": "v004",
+      "shader": "v001",
+      "lookdev": "v002",
+      "layout": "v004",
+      "scatter": "v003"
+    },
+    "char_scientist": {
+      "model": "v002",
+      "rig": "v004",
+      "texture": "v002",
+      "shader": "v002",
+      "groom": "v003",
+      "blendshape": "v002",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v001"
+    },
+    "prop_spacesuit": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v003",
+      "rig": "v001"
+    },
+    "fx_dust": {
+      "fx": "v003",
+      "cache": "v004"
+    },
+    "lightrig_ext_lunar": {
+      "hdri": "v002",
+      "lights": "v003"
+    }
+  }
+}

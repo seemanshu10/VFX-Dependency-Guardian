@@ -1,0 +1,53 @@
+{
+  "shot": "SQ120_SH020",
+  "sequence": "SQ120",
+  "name": "SH020",
+  "build": "2026-06-29T05:15:00+00:00",
+  "author": "S.Okoro",
+  "packages": {
+    "env_engine_room": {
+      "model": "v002",
+      "texture": "v002",
+      "shader": "v002",
+      "lookdev": "v002",
+      "layout": "v005",
+      "scatter": "v001",
+      "proxy": "v001"
+    },
+    "char_pilot": {
+      "model": "v003",
+      "rig": "v003",
+      "texture": "v004",
+      "shader": "v002",
+      "groom": "v001",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v003"
+    },
+    "creature_leviathan": {
+      "model": "v002",
+      "rig": "v004",
+      "texture": "v003",
+      "shader": "v003",
+      "groom": "v002",
+      "muscle": "v001",
+      "anim": "v004",
+      "cache": "v001"
+    },
+    "vehicle_dropship": {
+      "model": "v005",
+      "texture": "v003",
+      "rig": "v001",
+      "lookdev": "v003",
+      "proxy": "v002"
+    },
+    "fx_explosion": {
+      "fx": "v002",
+      "cache": "v001"
+    },
+    "lightrig_ext_storm": {
+      "hdri": "v002",
+      "lights": "v004"
+    }
+  }
+}

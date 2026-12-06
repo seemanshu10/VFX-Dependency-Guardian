@@ -1,0 +1,154 @@
+{
+  "asset": "creature_owl",
+  "name": "Messenger Owl",
+  "type": "creature",
+  "created": "2026-06-09T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-09T11:05:00+00:00",
+          "author": "h.ito",
+          "notes": "Hero closeup detail pass."
+        },
+        "v002": {
+          "status": "PENDING",
+          "published": "2026-06-19T16:15:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        }
+      }
+    },
+    "rig": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-12T13:20:00+00:00",
+          "author": "b.costa",
+          "notes": "Fixed elbow flipping."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-06-23T12:15:00+00:00",
+          "author": "b.costa",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-15T14:15:00+00:00",
+          "author": "s.dubois",
+          "notes": "Colour matched to plate."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-06-22T14:50:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v003": {
+          "status": "DEPRECATED",
+          "published": "2026-07-03T16:15:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v004": {
+          "status": "DEPRECATED",
+          "published": "2026-07-07T15:45:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v005": {
+          "status": "PENDING",
+          "published": "2026-07-15T16:05:00+00:00",
+          "author": "y.park",
+          "notes": "UDIM resolution bumped to 8K."
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-15T16:20:00+00:00",
+          "author": "s.dubois",
+          "notes": "SSS tuned for closeups."
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-06-19T17:00:00+00:00",
+          "author": "y.park",
+          "notes": "SSS tuned for closeups."
+        },
+        "v003": {
+          "status": "AVAILABLE",
+          "published": "2026-06-30T22:45:00+00:00",
+          "author": "s.dubois",
+          "notes": "SSS tuned for closeups."
+        }
+      }
+    },
+    "groom": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-25T13:30:00+00:00",
+          "author": "k.tanaka",
+          "notes": "Awaiting supervisor review."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-07-06T14:50:00+00:00",
+          "author": "k.tanaka",
+          "notes": "Awaiting supervisor review."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-07-14T14:20:00+00:00",
+          "author": "k.tanaka",
+          "notes": "Awaiting supervisor review."
+        }
+      }
+    },
+    "muscle": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-06-14T15:20:00+00:00",
+          "author": "b.costa",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-06-19T16:20:00+00:00",
+          "author": "b.costa",
+          "notes": ""
+        }
+      }
+    },
+    "anim": {
+      "versions": {
+        "v001": {
+          "status": "PENDING",
+          "published": "2026-07-03T15:05:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        }
+      }
+    },
+    "cache": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-06-16T14:05:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

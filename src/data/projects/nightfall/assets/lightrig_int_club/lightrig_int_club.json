@@ -1,0 +1,40 @@
+{
+  "asset": "lightrig_int_club",
+  "name": "Club Interior Light Rig",
+  "type": "lightrig",
+  "created": "2026-02-21T09:00:00+00:00",
+  "components": {
+    "hdri": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-02-21T12:40:00+00:00",
+          "author": "d.kim",
+          "notes": "Supervisor feedback addressed."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-03-07T09:05:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-03-18T09:15:00+00:00",
+          "author": "d.kim",
+          "notes": ""
+        }
+      }
+    },
+    "lights": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-02-22T17:20:00+00:00",
+          "author": "g.rossi",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

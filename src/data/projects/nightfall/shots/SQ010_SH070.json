@@ -1,0 +1,50 @@
+{
+  "shot": "SQ010_SH070",
+  "sequence": "SQ010",
+  "name": "SH070",
+  "build": "2026-04-15T08:30:00+00:00",
+  "author": "M.Lindqvist",
+  "packages": {
+    "env_alley": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v003",
+      "lookdev": "v002",
+      "layout": "v003",
+      "scatter": "v002",
+      "proxy": "v002"
+    },
+    "char_officer": {
+      "model": "v002",
+      "rig": "v003",
+      "texture": "v002",
+      "shader": "v003",
+      "groom": "v002",
+      "blendshape": "v002",
+      "cloth": "v004",
+      "anim": "v001",
+      "cache": "v001"
+    },
+    "prop_microphone": {
+      "model": "v002",
+      "texture": "v004",
+      "shader": "v001",
+      "rig": "v002"
+    },
+    "vehicle_sedan": {
+      "model": "v002",
+      "texture": "v002",
+      "shader": "v002",
+      "lookdev": "v004",
+      "proxy": "v003"
+    },
+    "fx_muzzle_flash": {
+      "fx": "v001",
+      "cache": "v002"
+    },
+    "lightrig_ext_night": {
+      "hdri": "v003",
+      "lights": "v005"
+    }
+  }
+}

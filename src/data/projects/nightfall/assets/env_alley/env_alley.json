@@ -1,0 +1,138 @@
+{
+  "asset": "env_alley",
+  "name": "Rain Alley",
+  "type": "environment",
+  "created": "2026-02-16T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-02-16T11:15:00+00:00",
+          "author": "h.ito",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-02-27T16:45:00+00:00",
+          "author": "h.ito",
+          "notes": "Added secondary detail."
+        },
+        "v003": {
+          "status": "AVAILABLE",
+          "published": "2026-03-04T19:05:00+00:00",
+          "author": "a.chen",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-02-17T14:05:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-02-26T15:00:00+00:00",
+          "author": "s.dubois",
+          "notes": "Built on a local texture upstream that was never published."
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-02-20T13:20:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-03-02T10:15:00+00:00",
+          "author": "y.park",
+          "notes": "SSS tuned for closeups."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-03-09T13:50:00+00:00",
+          "author": "s.dubois",
+          "notes": "Roughness response fixed."
+        }
+      }
+    },
+    "lookdev": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-02-28T10:00:00+00:00",
+          "author": "l.novak",
+          "notes": "Lighting response reworked."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-03-08T15:15:00+00:00",
+          "author": "g.rossi",
+          "notes": ""
+        }
+      }
+    },
+    "layout": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-02-20T10:50:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-03-02T12:00:00+00:00",
+          "author": "v.singh",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-03-12T12:15:00+00:00",
+          "author": "t.brandt",
+          "notes": ""
+        }
+      }
+    },
+    "scatter": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-03-08T14:30:00+00:00",
+          "author": "v.singh",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-03-19T17:50:00+00:00",
+          "author": "v.singh",
+          "notes": "Supervisor feedback addressed."
+        }
+      }
+    },
+    "proxy": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-03-06T11:20:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-03-10T08:30:00+00:00",
+          "author": "l.novak",
+          "notes": "Supervisor feedback addressed."
+        }
+      }
+    }
+  }
+}

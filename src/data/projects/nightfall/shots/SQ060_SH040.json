@@ -1,0 +1,40 @@
+{
+  "shot": "SQ060_SH040",
+  "sequence": "SQ060",
+  "name": "SH040",
+  "build": "2026-04-18T11:15:00+00:00",
+  "author": "R.Patel",
+  "packages": {
+    "env_jazz_club": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v003",
+      "lookdev": "v003",
+      "layout": "v002",
+      "scatter": "v002",
+      "proxy": "v001"
+    },
+    "char_detective": {
+      "model": "v004",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v002",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v002"
+    },
+    "lightrig_int_club": {
+      "hdri": "v003",
+      "lights": "v001"
+    },
+    "veg_ivy": {
+      "model": "v002",
+      "texture": "v003",
+      "shader": "v002",
+      "proxy": "v002",
+      "scatter": "v001"
+    }
+  }
+}

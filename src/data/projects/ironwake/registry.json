@@ -1,0 +1,2977 @@
+{
+  "schema_version": 1,
+  "description": "Master version registry. The source of approved truth. Status belongs to a VERSION, never to a component. 'dependencies' pins the upstream component versions that a version was built against; an empty object means the version has no upstream.",
+  "assets": {
+    "char_captain": {
+      "name": "Captain Reyes",
+      "type": "character",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-15T12:20:00+00:00",
+              "author": "l.novak",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "rig": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-19T09:00:00+00:00",
+              "author": "b.costa",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-17T13:40:00+00:00",
+              "author": "y.park",
+              "notes": "UDIM resolution bumped to 8K.",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-24T13:50:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-08T12:20:00+00:00",
+              "author": "s.dubois",
+              "notes": "Roughness response fixed.",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-13T10:30:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            }
+          }
+        },
+        "groom": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-27T15:05:00+00:00",
+              "author": "k.tanaka",
+              "notes": "Blocking pass only.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-08T15:05:00+00:00",
+              "author": "k.tanaka",
+              "notes": "Awaiting supervisor review.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v003": {
+              "status": "AVAILABLE",
+              "published": "2026-05-14T19:45:00+00:00",
+              "author": "k.tanaka",
+              "notes": "Clumping and frizz pass.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v004": {
+              "status": "AVAILABLE",
+              "published": "2026-05-20T19:00:00+00:00",
+              "author": "k.tanaka",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        },
+        "blendshape": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-05T12:20:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        },
+        "cloth": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-27T14:00:00+00:00",
+              "author": "r.silva",
+              "notes": "",
+              "dependencies": {
+                "model": "v001",
+                "rig": "v001"
+              }
+            }
+          }
+        },
+        "anim": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-13T09:20:00+00:00",
+              "author": "c.obi",
+              "notes": "",
+              "dependencies": {
+                "rig": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-21T12:00:00+00:00",
+              "author": "n.haddad",
+              "notes": "",
+              "dependencies": {
+                "rig": "v001"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-26T09:45:00+00:00",
+              "author": "j.rivera",
+              "notes": "Client notes addressed.",
+              "dependencies": {
+                "rig": "v001"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-06-01T07:50:00+00:00",
+              "author": "n.haddad",
+              "notes": "Client notes addressed.",
+              "dependencies": {
+                "rig": "v001"
+              }
+            }
+          }
+        },
+        "cache": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-23T15:45:00+00:00",
+              "author": "j.rivera",
+              "notes": "",
+              "dependencies": {
+                "anim": "v002",
+                "cloth": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-07T12:50:00+00:00",
+              "author": "j.rivera",
+              "notes": "Resim with new collisions.",
+              "dependencies": {
+                "anim": "v004",
+                "cloth": "v001"
+              }
+            }
+          }
+        }
+      }
+    },
+    "char_engineer": {
+      "name": "Chief Engineer",
+      "type": "character",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-15T11:50:00+00:00",
+              "author": "f.weber",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-19T15:45:00+00:00",
+              "author": "l.novak",
+              "notes": "Client note: silhouette tweak.",
+              "dependencies": {}
+            },
+            "v003": {
+              "status": "AVAILABLE",
+              "published": "2026-04-27T16:00:00+00:00",
+              "author": "f.weber",
+              "notes": "UVs relaid for UDIMs.",
+              "dependencies": {}
+            },
+            "v004": {
+              "status": "AVAILABLE",
+              "published": "2026-05-11T20:30:00+00:00",
+              "author": "a.chen",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "rig": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-17T14:05:00+00:00",
+              "author": "b.costa",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-30T18:20:00+00:00",
+              "author": "b.costa",
+              "notes": "Facial controls added.",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-04T21:15:00+00:00",
+              "author": "m.okafor",
+              "notes": "Rebuilt on latest model.",
+              "dependencies": {
+                "model": "v003"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-05-11T02:15:00+00:00",
+              "author": "m.okafor",
+              "notes": "Facial controls added.",
+              "dependencies": {
+                "model": "v004"
+              }
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-19T14:30:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-27T11:05:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v003": {
+              "status": "DEPRECATED",
+              "published": "2026-05-01T10:20:00+00:00",
+              "author": "y.park",
+              "notes": "Wear and dirt pass.",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-05-10T10:45:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v003"
+              }
+            },
+            "v005": {
+              "status": "AVAILABLE",
+              "published": "2026-05-22T10:15:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-18T13:15:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-27T16:50:00+00:00",
+              "author": "s.dubois",
+              "notes": "Roughness response fixed.",
+              "dependencies": {
+                "texture": "v002"
+              }
+            },
+            "v003": {
+              "status": "DEPRECATED",
+              "published": "2026-05-10T19:00:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v004"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-05-21T18:00:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v005"
+              }
+            }
+          }
+        },
+        "groom": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-23T15:50:00+00:00",
+              "author": "k.tanaka",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-03T18:45:00+00:00",
+              "author": "k.tanaka",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-12T19:50:00+00:00",
+              "author": "k.tanaka",
+              "notes": "Blocking pass only.",
+              "dependencies": {
+                "model": "v003"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-05-17T22:30:00+00:00",
+              "author": "k.tanaka",
+              "notes": "",
+              "dependencies": {
+                "model": "v004"
+              }
+            }
+          }
+        },
+        "blendshape": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-25T14:30:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-03T17:30:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v003"
+              }
+            },
+            "v003": {
+              "status": "AVAILABLE",
+              "published": "2026-05-07T17:15:00+00:00",
+              "author": "k.tanaka",
+              "notes": "",
+              "dependencies": {
+                "model": "v004"
+              }
+            }
+          }
+        },
+        "cloth": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-05-03T12:05:00+00:00",
+              "author": "r.silva",
+              "notes": "",
+              "dependencies": {
+                "model": "v001",
+                "rig": "v001"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-05-07T16:30:00+00:00",
+              "author": "r.silva",
+              "notes": "",
+              "dependencies": {
+                "model": "v003",
+                "rig": "v003"
+              }
+            },
+            "v003": {
+              "status": "PENDING",
+              "published": "2026-05-19T19:05:00+00:00",
+              "author": "r.silva",
+              "notes": "",
+              "dependencies": {
+                "model": "v004",
+                "rig": "v001"
+              }
+            }
+          }
+        },
+        "anim": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-29T12:00:00+00:00",
+              "author": "c.obi",
+              "notes": "Splined, ready for review.",
+              "dependencies": {
+                "rig": "v002"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-05-12T15:40:00+00:00",
+              "author": "c.obi",
+              "notes": "Blocking.",
+              "dependencies": {
+                "rig": "v004"
+              }
+            }
+          }
+        },
+        "cache": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-05-17T10:30:00+00:00",
+              "author": "j.rivera",
+              "notes": "Resim with new collisions.",
+              "dependencies": {
+                "anim": "v001",
+                "cloth": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-23T10:05:00+00:00",
+              "author": "j.rivera",
+              "notes": "",
+              "dependencies": {
+                "anim": "v001",
+                "cloth": "v002"
+              }
+            },
+            "v003": {
+              "status": "PENDING",
+              "published": "2026-05-29T09:20:00+00:00",
+              "author": "j.rivera",
+              "notes": "",
+              "dependencies": {
+                "anim": "v002",
+                "cloth": "v003"
+              }
+            }
+          }
+        }
+      }
+    },
+    "char_pilot": {
+      "name": "Pilot Vance",
+      "type": "character",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-26T17:05:00+00:00",
+              "author": "h.ito",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-01T22:45:00+00:00",
+              "author": "l.novak",
+              "notes": "Hero closeup detail pass.",
+              "dependencies": {}
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-06T22:45:00+00:00",
+              "author": "f.weber",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "rig": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-28T13:05:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-04T11:00:00+00:00",
+              "author": "b.costa",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v003": {
+              "status": "PENDING",
+              "published": "2026-05-08T10:50:00+00:00",
+              "author": "b.costa",
+              "notes": "",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-04T17:45:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-18T14:05:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-22T16:40:00+00:00",
+              "author": "y.park",
+              "notes": "UDIM resolution bumped to 8K.",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-06-05T15:45:00+00:00",
+              "author": "s.dubois",
+              "notes": "UDIM resolution bumped to 8K.",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-05-05T16:30:00+00:00",
+              "author": "s.dubois",
+              "notes": "Roughness response fixed.",
+              "dependencies": {
+                "texture": "v002"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-16T20:05:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v002"
+              }
+            }
+          }
+        },
+        "groom": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-04T13:30:00+00:00",
+              "author": "k.tanaka",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        },
+        "blendshape": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-06T14:45:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-15T19:00:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-24T17:30:00+00:00",
+              "author": "k.tanaka",
+              "notes": "Minor fixes.",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        },
+        "cloth": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-14T13:45:00+00:00",
+              "author": "r.silva",
+              "notes": "",
+              "dependencies": {
+                "model": "v002",
+                "rig": "v001"
+              }
+            }
+          }
+        },
+        "anim": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-10T16:45:00+00:00",
+              "author": "c.obi",
+              "notes": "Splined, ready for review.",
+              "dependencies": {
+                "rig": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-24T13:50:00+00:00",
+              "author": "j.rivera",
+              "notes": "Splined, ready for review.",
+              "dependencies": {
+                "rig": "v002"
+              }
+            },
+            "v003": {
+              "status": "AVAILABLE",
+              "published": "2026-06-05T12:20:00+00:00",
+              "author": "j.rivera",
+              "notes": "Client notes addressed.",
+              "dependencies": {
+                "rig": "v003"
+              }
+            }
+          }
+        },
+        "cache": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-05-04T17:50:00+00:00",
+              "author": "j.rivera",
+              "notes": "",
+              "dependencies": {
+                "anim": "v001",
+                "cloth": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-17T20:45:00+00:00",
+              "author": "j.rivera",
+              "notes": "Pulled from the show after a bad sim.",
+              "dependencies": {
+                "anim": "v002",
+                "cloth": "v001"
+              }
+            },
+            "v003": {
+              "status": "PENDING",
+              "published": "2026-05-27T18:20:00+00:00",
+              "author": "j.rivera",
+              "notes": "",
+              "dependencies": {
+                "anim": "v001",
+                "cloth": "v001"
+              }
+            }
+          }
+        }
+      }
+    },
+    "creature_leviathan": {
+      "name": "Leviathan",
+      "type": "creature",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-22T12:00:00+00:00",
+              "author": "h.ito",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-27T09:00:00+00:00",
+              "author": "f.weber",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "rig": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-23T15:00:00+00:00",
+              "author": "m.okafor",
+              "notes": "Fixed elbow flipping.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-27T15:15:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v003": {
+              "status": "DEPRECATED",
+              "published": "2026-05-08T20:00:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-05-20T19:00:00+00:00",
+              "author": "b.costa",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-24T11:15:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-03T09:40:00+00:00",
+              "author": "y.park",
+              "notes": "UDIM resolution bumped to 8K.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-11T09:40:00+00:00",
+              "author": "y.park",
+              "notes": "Wear and dirt pass.",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-28T13:20:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-08T11:00:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v002"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-16T09:20:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v003"
+              }
+            }
+          }
+        },
+        "groom": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-08T09:30:00+00:00",
+              "author": "k.tanaka",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-15T11:40:00+00:00",
+              "author": "k.tanaka",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        },
+        "muscle": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-02T13:00:00+00:00",
+              "author": "b.costa",
+              "notes": "",
+              "dependencies": {
+                "model": "v002",
+                "rig": "v001"
+              }
+            }
+          }
+        },
+        "anim": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-16T15:40:00+00:00",
+              "author": "c.obi",
+              "notes": "Splined, ready for review.",
+              "dependencies": {
+                "rig": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-28T18:40:00+00:00",
+              "author": "j.rivera",
+              "notes": "",
+              "dependencies": {
+                "rig": "v002"
+              }
+            },
+            "v003": {
+              "status": "DEPRECATED",
+              "published": "2026-06-11T19:00:00+00:00",
+              "author": "n.haddad",
+              "notes": "",
+              "dependencies": {
+                "rig": "v003"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-06-24T23:00:00+00:00",
+              "author": "j.rivera",
+              "notes": "Blocking.",
+              "dependencies": {
+                "rig": "v001"
+              }
+            }
+          }
+        },
+        "cache": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-29T10:05:00+00:00",
+              "author": "j.rivera",
+              "notes": "",
+              "dependencies": {
+                "anim": "v004",
+                "muscle": "v001"
+              }
+            }
+          }
+        }
+      }
+    },
+    "vehicle_battleship": {
+      "name": "Ironwake Battleship",
+      "type": "vehicle",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-10T12:05:00+00:00",
+              "author": "l.novak",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-14T15:15:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-18T13:50:00+00:00",
+              "author": "s.dubois",
+              "notes": "SSS tuned for closeups.",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-01T11:00:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-14T10:40:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            }
+          }
+        },
+        "rig": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-19T16:15:00+00:00",
+              "author": "b.costa",
+              "notes": "Space switching added.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-28T19:15:00+00:00",
+              "author": "b.costa",
+              "notes": "Space switching added.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v003": {
+              "status": "AVAILABLE",
+              "published": "2026-05-02T22:00:00+00:00",
+              "author": "b.costa",
+              "notes": "Fixed elbow flipping.",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        },
+        "lookdev": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-14T12:20:00+00:00",
+              "author": "g.rossi",
+              "notes": "",
+              "dependencies": {
+                "model": "v001",
+                "shader": "v003"
+              }
+            }
+          }
+        },
+        "proxy": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-30T14:50:00+00:00",
+              "author": "t.brandt",
+              "notes": "Awaiting review.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-11T12:05:00+00:00",
+              "author": "t.brandt",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        }
+      }
+    },
+    "vehicle_dropship": {
+      "name": "Dropship",
+      "type": "vehicle",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-09T16:20:00+00:00",
+              "author": "l.novak",
+              "notes": "Hero closeup detail pass.",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-16T20:15:00+00:00",
+              "author": "h.ito",
+              "notes": "Client note: silhouette tweak.",
+              "dependencies": {}
+            },
+            "v003": {
+              "status": "DEPRECATED",
+              "published": "2026-04-25T17:50:00+00:00",
+              "author": "h.ito",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-05-01T14:50:00+00:00",
+              "author": "h.ito",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v005": {
+              "status": "PENDING",
+              "published": "2026-05-13T17:05:00+00:00",
+              "author": "l.novak",
+              "notes": "UVs relaid for UDIMs.",
+              "dependencies": {}
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-12T10:20:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-19T09:30:00+00:00",
+              "author": "y.park",
+              "notes": "Colour matched to plate.",
+              "dependencies": {
+                "model": "v003"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-04-23T07:40:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v005"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-11T15:45:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-04-16T12:45:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v002"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-04-21T17:30:00+00:00",
+              "author": "y.park",
+              "notes": "SSS tuned for closeups.",
+              "dependencies": {
+                "texture": "v002"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-04-26T14:40:00+00:00",
+              "author": "y.park",
+              "notes": "Roughness response fixed.",
+              "dependencies": {
+                "texture": "v003"
+              }
+            }
+          }
+        },
+        "rig": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-15T14:05:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v005"
+              }
+            }
+          }
+        },
+        "lookdev": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-21T13:00:00+00:00",
+              "author": "l.novak",
+              "notes": "",
+              "dependencies": {
+                "model": "v002",
+                "shader": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-28T11:40:00+00:00",
+              "author": "l.novak",
+              "notes": "Lighting response reworked.",
+              "dependencies": {
+                "model": "v003",
+                "shader": "v003"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-03T13:40:00+00:00",
+              "author": "l.novak",
+              "notes": "",
+              "dependencies": {
+                "model": "v001",
+                "shader": "v001"
+              }
+            }
+          }
+        },
+        "proxy": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-14T16:20:00+00:00",
+              "author": "t.brandt",
+              "notes": "Minor fixes.",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-04-26T17:45:00+00:00",
+              "author": "t.brandt",
+              "notes": "Minor fixes.",
+              "dependencies": {
+                "model": "v005"
+              }
+            }
+          }
+        }
+      }
+    },
+    "vehicle_submarine": {
+      "name": "Scout Submarine",
+      "type": "vehicle",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-06T13:15:00+00:00",
+              "author": "a.chen",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-18T17:15:00+00:00",
+              "author": "a.chen",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-10T15:50:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-23T18:45:00+00:00",
+              "author": "s.dubois",
+              "notes": "Colour matched to plate.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v003": {
+              "status": "AVAILABLE",
+              "published": "2026-04-27T19:40:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v004": {
+              "status": "PENDING",
+              "published": "2026-05-06T18:30:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-10T14:15:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-21T13:40:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v002"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-01T13:15:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v002"
+              }
+            },
+            "v004": {
+              "status": "DEPRECATED",
+              "published": "2026-05-07T11:20:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v003"
+              }
+            },
+            "v005": {
+              "status": "APPROVED",
+              "published": "2026-05-18T15:00:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v004"
+              }
+            }
+          }
+        },
+        "rig": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-09T12:15:00+00:00",
+              "author": "b.costa",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-22T13:05:00+00:00",
+              "author": "m.okafor",
+              "notes": "Space switching added.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-04-28T11:40:00+00:00",
+              "author": "b.costa",
+              "notes": "Fixed elbow flipping.",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-05-11T12:15:00+00:00",
+              "author": "b.costa",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        },
+        "lookdev": {
+          "versions": {
+            "v001": {
+              "status": "PENDING",
+              "published": "2026-04-14T09:45:00+00:00",
+              "author": "g.rossi",
+              "notes": "",
+              "dependencies": {
+                "model": "v001",
+                "shader": "v005"
+              }
+            }
+          }
+        },
+        "proxy": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-21T11:20:00+00:00",
+              "author": "l.novak",
+              "notes": "Supervisor feedback addressed.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-30T09:20:00+00:00",
+              "author": "t.brandt",
+              "notes": "Minor fixes.",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        }
+      }
+    },
+    "prop_rifle": {
+      "name": "Pulse Rifle",
+      "type": "prop",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-09T13:40:00+00:00",
+              "author": "h.ito",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-13T16:00:00+00:00",
+              "author": "h.ito",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-04-27T19:15:00+00:00",
+              "author": "f.weber",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-13T17:30:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-24T20:30:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-17T17:40:00+00:00",
+              "author": "y.park",
+              "notes": "Roughness response fixed.",
+              "dependencies": {
+                "texture": "v002"
+              }
+            }
+          }
+        },
+        "rig": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-15T16:15:00+00:00",
+              "author": "b.costa",
+              "notes": "Facial controls added.",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        }
+      }
+    },
+    "prop_helmet": {
+      "name": "Pressure Helmet",
+      "type": "prop",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-25T11:50:00+00:00",
+              "author": "a.chen",
+              "notes": "Topology cleanup for deformation.",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-30T08:00:00+00:00",
+              "author": "a.chen",
+              "notes": "Hero closeup detail pass.",
+              "dependencies": {}
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-06T05:15:00+00:00",
+              "author": "l.novak",
+              "notes": "UVs relaid for UDIMs.",
+              "dependencies": {}
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-27T16:50:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-05-03T16:30:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-14T19:40:00+00:00",
+              "author": "y.park",
+              "notes": "SSS tuned for closeups.",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v003": {
+              "status": "AVAILABLE",
+              "published": "2026-05-18T22:45:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v004": {
+              "status": "PENDING",
+              "published": "2026-05-28T22:00:00+00:00",
+              "author": "s.dubois",
+              "notes": "SSS tuned for closeups.",
+              "dependencies": {
+                "texture": "v001"
+              }
+            }
+          }
+        },
+        "rig": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-05-04T16:30:00+00:00",
+              "author": "b.costa",
+              "notes": "Facial controls added.",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v002": {
+              "status": "PENDING",
+              "published": "2026-05-08T13:20:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        }
+      }
+    },
+    "prop_console": {
+      "name": "Bridge Console",
+      "type": "prop",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-06T15:00:00+00:00",
+              "author": "f.weber",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-08T12:05:00+00:00",
+              "author": "s.dubois",
+              "notes": "UDIM resolution bumped to 8K.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-04-12T10:40:00+00:00",
+              "author": "y.park",
+              "notes": "Colour matched to plate.",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-14T15:05:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-20T15:50:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v003": {
+              "status": "AVAILABLE",
+              "published": "2026-04-26T14:45:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v002"
+              }
+            }
+          }
+        },
+        "rig": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-15T12:20:00+00:00",
+              "author": "b.costa",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-04-27T16:20:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        }
+      }
+    },
+    "env_ocean": {
+      "name": "Open Ocean",
+      "type": "environment",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-19T11:00:00+00:00",
+              "author": "f.weber",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-28T14:45:00+00:00",
+              "author": "f.weber",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-07T18:50:00+00:00",
+              "author": "l.novak",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-23T10:15:00+00:00",
+              "author": "y.park",
+              "notes": "UDIM resolution bumped to 8K.",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-04-28T14:40:00+00:00",
+              "author": "y.park",
+              "notes": "Wear and dirt pass.",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-23T13:00:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-03T11:30:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v003": {
+              "status": "DEPRECATED",
+              "published": "2026-05-14T09:20:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v004": {
+              "status": "DEPRECATED",
+              "published": "2026-05-21T11:15:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v002"
+              }
+            },
+            "v005": {
+              "status": "AVAILABLE",
+              "published": "2026-05-26T08:30:00+00:00",
+              "author": "s.dubois",
+              "notes": "Roughness response fixed.",
+              "dependencies": {
+                "texture": "v002"
+              }
+            }
+          }
+        },
+        "lookdev": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-28T15:50:00+00:00",
+              "author": "g.rossi",
+              "notes": "",
+              "dependencies": {
+                "model": "v002",
+                "shader": "v002"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-08T15:00:00+00:00",
+              "author": "g.rossi",
+              "notes": "Lighting response reworked.",
+              "dependencies": {
+                "model": "v002",
+                "shader": "v003"
+              }
+            }
+          }
+        },
+        "layout": {
+          "versions": {
+            "v001": {
+              "status": "PENDING",
+              "published": "2026-04-23T09:05:00+00:00",
+              "author": "t.brandt",
+              "notes": "Camera-driven layout adjustments.",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        },
+        "scatter": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-04T11:00:00+00:00",
+              "author": "v.singh",
+              "notes": "Awaiting review.",
+              "dependencies": {
+                "layout": "v001"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-05-11T12:15:00+00:00",
+              "author": "v.singh",
+              "notes": "Supervisor feedback addressed.",
+              "dependencies": {
+                "layout": "v001"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-17T14:40:00+00:00",
+              "author": "v.singh",
+              "notes": "",
+              "dependencies": {
+                "layout": "v001"
+              }
+            }
+          }
+        },
+        "proxy": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-05-01T14:45:00+00:00",
+              "author": "t.brandt",
+              "notes": "Minor fixes.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-12T14:40:00+00:00",
+              "author": "l.novak",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v003": {
+              "status": "DEPRECATED",
+              "published": "2026-05-18T18:30:00+00:00",
+              "author": "l.novak",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-06-01T15:30:00+00:00",
+              "author": "t.brandt",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v005": {
+              "status": "AVAILABLE",
+              "published": "2026-06-11T13:40:00+00:00",
+              "author": "t.brandt",
+              "notes": "",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        }
+      }
+    },
+    "env_bridge": {
+      "name": "Ship Bridge",
+      "type": "environment",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-10T12:05:00+00:00",
+              "author": "f.weber",
+              "notes": "Added secondary detail.",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-15T12:00:00+00:00",
+              "author": "f.weber",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-04-20T10:05:00+00:00",
+              "author": "f.weber",
+              "notes": "Added secondary detail.",
+              "dependencies": {}
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-14T15:30:00+00:00",
+              "author": "s.dubois",
+              "notes": "UDIM resolution bumped to 8K.",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-18T15:40:00+00:00",
+              "author": "y.park",
+              "notes": "Roughness response fixed.",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-30T20:30:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            }
+          }
+        },
+        "lookdev": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-13T11:45:00+00:00",
+              "author": "l.novak",
+              "notes": "Lighting response reworked.",
+              "dependencies": {
+                "model": "v003",
+                "shader": "v002"
+              }
+            }
+          }
+        },
+        "layout": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-18T16:05:00+00:00",
+              "author": "t.brandt",
+              "notes": "Camera-driven layout adjustments.",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-02T13:15:00+00:00",
+              "author": "t.brandt",
+              "notes": "Set dressing update.",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        },
+        "scatter": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-15T13:15:00+00:00",
+              "author": "v.singh",
+              "notes": "",
+              "dependencies": {
+                "layout": "v001"
+              }
+            },
+            "v002": {
+              "status": "PENDING",
+              "published": "2026-04-28T17:00:00+00:00",
+              "author": "v.singh",
+              "notes": "Supervisor feedback addressed.",
+              "dependencies": {
+                "layout": "v002"
+              }
+            }
+          }
+        },
+        "proxy": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-28T15:15:00+00:00",
+              "author": "l.novak",
+              "notes": "Awaiting review.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-12T16:30:00+00:00",
+              "author": "t.brandt",
+              "notes": "Minor fixes.",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v003": {
+              "status": "PENDING",
+              "published": "2026-05-23T21:15:00+00:00",
+              "author": "t.brandt",
+              "notes": "Minor fixes.",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        }
+      }
+    },
+    "env_engine_room": {
+      "name": "Engine Room",
+      "type": "environment",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-19T14:00:00+00:00",
+              "author": "l.novak",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "PENDING",
+              "published": "2026-04-30T19:00:00+00:00",
+              "author": "h.ito",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-23T11:00:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-01T15:40:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-23T14:45:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "PENDING",
+              "published": "2026-04-30T17:05:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v002"
+              }
+            }
+          }
+        },
+        "lookdev": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-25T11:45:00+00:00",
+              "author": "g.rossi",
+              "notes": "Turntable approved.",
+              "dependencies": {
+                "model": "v001",
+                "shader": "v001"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-05-08T10:15:00+00:00",
+              "author": "l.novak",
+              "notes": "",
+              "dependencies": {
+                "model": "v002",
+                "shader": "v002"
+              }
+            }
+          }
+        },
+        "layout": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-23T10:05:00+00:00",
+              "author": "v.singh",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-05T14:00:00+00:00",
+              "author": "v.singh",
+              "notes": "Set dressing update.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v003": {
+              "status": "DEPRECATED",
+              "published": "2026-05-15T18:45:00+00:00",
+              "author": "v.singh",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-05-28T15:45:00+00:00",
+              "author": "t.brandt",
+              "notes": "Camera-driven layout adjustments.",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v005": {
+              "status": "AVAILABLE",
+              "published": "2026-06-11T12:45:00+00:00",
+              "author": "v.singh",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        },
+        "scatter": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-05-09T11:40:00+00:00",
+              "author": "v.singh",
+              "notes": "",
+              "dependencies": {
+                "layout": "v005"
+              }
+            }
+          }
+        },
+        "proxy": {
+          "versions": {
+            "v001": {
+              "status": "PENDING",
+              "published": "2026-05-07T11:05:00+00:00",
+              "author": "t.brandt",
+              "notes": "Supervisor feedback addressed.",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        }
+      }
+    },
+    "set_deck": {
+      "name": "Flight Deck",
+      "type": "set",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-11T10:00:00+00:00",
+              "author": "f.weber",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-20T13:20:00+00:00",
+              "author": "a.chen",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-01T11:15:00+00:00",
+              "author": "l.novak",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-15T13:05:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-17T14:40:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-30T11:45:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-05T15:30:00+00:00",
+              "author": "y.park",
+              "notes": "Roughness response fixed.",
+              "dependencies": {
+                "texture": "v001"
+              }
+            }
+          }
+        },
+        "layout": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-20T14:05:00+00:00",
+              "author": "t.brandt",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-29T19:30:00+00:00",
+              "author": "t.brandt",
+              "notes": "Set dressing update.",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-08T21:40:00+00:00",
+              "author": "v.singh",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v004": {
+              "status": "APPROVED",
+              "published": "2026-05-16T23:40:00+00:00",
+              "author": "v.singh",
+              "notes": "",
+              "dependencies": {
+                "model": "v003"
+              }
+            }
+          }
+        },
+        "proxy": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-23T16:45:00+00:00",
+              "author": "t.brandt",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-05-04T20:00:00+00:00",
+              "author": "l.novak",
+              "notes": "Awaiting review.",
+              "dependencies": {
+                "model": "v001"
+              }
+            }
+          }
+        },
+        "lookdev": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-21T11:40:00+00:00",
+              "author": "g.rossi",
+              "notes": "Lighting response reworked.",
+              "dependencies": {
+                "model": "v001",
+                "shader": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-05T13:05:00+00:00",
+              "author": "l.novak",
+              "notes": "Lighting response reworked.",
+              "dependencies": {
+                "model": "v002",
+                "shader": "v002"
+              }
+            },
+            "v003": {
+              "status": "AVAILABLE",
+              "published": "2026-05-14T12:00:00+00:00",
+              "author": "g.rossi",
+              "notes": "Turntable approved.",
+              "dependencies": {
+                "model": "v002",
+                "shader": "v003"
+              }
+            }
+          }
+        }
+      }
+    },
+    "crowd_crew": {
+      "name": "Deck Crew Agent",
+      "type": "crowd",
+      "components": {
+        "model": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-14T11:15:00+00:00",
+              "author": "l.novak",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "PENDING",
+              "published": "2026-04-24T08:40:00+00:00",
+              "author": "a.chen",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "texture": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-15T12:30:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-21T15:00:00+00:00",
+              "author": "y.park",
+              "notes": "Wear and dirt pass.",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v003": {
+              "status": "AVAILABLE",
+              "published": "2026-04-29T20:15:00+00:00",
+              "author": "s.dubois",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        },
+        "shader": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-20T10:15:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-02T13:50:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v002"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-13T13:50:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v002"
+              }
+            },
+            "v004": {
+              "status": "AVAILABLE",
+              "published": "2026-05-18T13:50:00+00:00",
+              "author": "y.park",
+              "notes": "",
+              "dependencies": {
+                "texture": "v003"
+              }
+            }
+          }
+        },
+        "rig": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-17T13:45:00+00:00",
+              "author": "b.costa",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-27T11:00:00+00:00",
+              "author": "m.okafor",
+              "notes": "",
+              "dependencies": {
+                "model": "v001"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-05-09T13:40:00+00:00",
+              "author": "b.costa",
+              "notes": "",
+              "dependencies": {
+                "model": "v002"
+              }
+            }
+          }
+        },
+        "anim": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-30T10:40:00+00:00",
+              "author": "c.obi",
+              "notes": "",
+              "dependencies": {
+                "rig": "v002"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-05-08T12:15:00+00:00",
+              "author": "n.haddad",
+              "notes": "",
+              "dependencies": {
+                "rig": "v003"
+              }
+            }
+          }
+        },
+        "agent": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-19T10:00:00+00:00",
+              "author": "r.silva",
+              "notes": "",
+              "dependencies": {
+                "rig": "v002",
+                "anim": "v001"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-05-03T13:20:00+00:00",
+              "author": "r.silva",
+              "notes": "Awaiting review.",
+              "dependencies": {
+                "rig": "v003",
+                "anim": "v002"
+              }
+            }
+          }
+        }
+      }
+    },
+    "fx_ocean_spray": {
+      "name": "Ocean Spray",
+      "type": "fx",
+      "components": {
+        "fx": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-24T14:05:00+00:00",
+              "author": "r.silva",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-28T11:15:00+00:00",
+              "author": "p.nair",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "cache": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-25T17:05:00+00:00",
+              "author": "n.haddad",
+              "notes": "",
+              "dependencies": {
+                "fx": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-05-03T22:50:00+00:00",
+              "author": "n.haddad",
+              "notes": "",
+              "dependencies": {
+                "fx": "v001"
+              }
+            },
+            "v003": {
+              "status": "DEPRECATED",
+              "published": "2026-05-12T20:40:00+00:00",
+              "author": "j.rivera",
+              "notes": "",
+              "dependencies": {
+                "fx": "v001"
+              }
+            },
+            "v004": {
+              "status": "DEPRECATED",
+              "published": "2026-05-24T00:45:00+00:00",
+              "author": "n.haddad",
+              "notes": "",
+              "dependencies": {
+                "fx": "v002"
+              }
+            },
+            "v005": {
+              "status": "APPROVED",
+              "published": "2026-06-05T03:30:00+00:00",
+              "author": "n.haddad",
+              "notes": "",
+              "dependencies": {
+                "fx": "v002"
+              }
+            }
+          }
+        }
+      }
+    },
+    "fx_explosion": {
+      "name": "Hull Explosion",
+      "type": "fx",
+      "components": {
+        "fx": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-11T14:00:00+00:00",
+              "author": "p.nair",
+              "notes": "Timing retimed to cut.",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-21T13:05:00+00:00",
+              "author": "r.silva",
+              "notes": "Denser look per supe note.",
+              "dependencies": {}
+            }
+          }
+        },
+        "cache": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-14T09:20:00+00:00",
+              "author": "j.rivera",
+              "notes": "",
+              "dependencies": {
+                "fx": "v002"
+              }
+            }
+          }
+        }
+      }
+    },
+    "fx_wake": {
+      "name": "Ship Wake",
+      "type": "fx",
+      "components": {
+        "fx": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-07T12:05:00+00:00",
+              "author": "r.silva",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "cache": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-11T10:05:00+00:00",
+              "author": "j.rivera",
+              "notes": "",
+              "dependencies": {
+                "fx": "v001"
+              }
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-25T13:20:00+00:00",
+              "author": "j.rivera",
+              "notes": "",
+              "dependencies": {
+                "fx": "v001"
+              }
+            },
+            "v003": {
+              "status": "APPROVED",
+              "published": "2026-04-29T15:20:00+00:00",
+              "author": "n.haddad",
+              "notes": "",
+              "dependencies": {
+                "fx": "v001"
+              }
+            }
+          }
+        }
+      }
+    },
+    "dmp_storm_sky": {
+      "name": "Storm Sky DMP",
+      "type": "matte_painting",
+      "components": {
+        "painting": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-06T09:05:00+00:00",
+              "author": "e.moreau",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "DEPRECATED",
+              "published": "2026-04-19T11:45:00+00:00",
+              "author": "e.moreau",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v003": {
+              "status": "PENDING",
+              "published": "2026-05-02T14:50:00+00:00",
+              "author": "e.moreau",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "projection": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-08T15:20:00+00:00",
+              "author": "e.moreau",
+              "notes": "Awaiting review.",
+              "dependencies": {
+                "painting": "v002"
+              }
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-15T16:50:00+00:00",
+              "author": "e.moreau",
+              "notes": "",
+              "dependencies": {
+                "painting": "v003"
+              }
+            }
+          }
+        }
+      }
+    },
+    "lightrig_ext_storm": {
+      "name": "Storm Light Rig",
+      "type": "lightrig",
+      "components": {
+        "hdri": {
+          "versions": {
+            "v001": {
+              "status": "DEPRECATED",
+              "published": "2026-04-14T15:05:00+00:00",
+              "author": "d.kim",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "APPROVED",
+              "published": "2026-04-20T14:30:00+00:00",
+              "author": "d.kim",
+              "notes": "Supervisor feedback addressed.",
+              "dependencies": {}
+            }
+          }
+        },
+        "lights": {
+          "versions": {
+            "v001": {
+              "status": "AVAILABLE",
+              "published": "2026-04-18T15:00:00+00:00",
+              "author": "g.rossi",
+              "notes": "Supervisor feedback addressed.",
+              "dependencies": {
+                "hdri": "v001"
+              }
+            },
+            "v002": {
+              "status": "AVAILABLE",
+              "published": "2026-04-27T18:00:00+00:00",
+              "author": "g.rossi",
+              "notes": "Awaiting review.",
+              "dependencies": {
+                "hdri": "v001"
+              }
+            },
+            "v003": {
+              "status": "DEPRECATED",
+              "published": "2026-05-10T18:05:00+00:00",
+              "author": "g.rossi",
+              "notes": "",
+              "dependencies": {
+                "hdri": "v002"
+              }
+            },
+            "v004": {
+              "status": "AVAILABLE",
+              "published": "2026-05-24T16:15:00+00:00",
+              "author": "d.kim",
+              "notes": "Awaiting review.",
+              "dependencies": {
+                "hdri": "v002"
+              }
+            }
+          }
+        }
+      }
+    },
+    "lightrig_int_bridge": {
+      "name": "Bridge Light Rig",
+      "type": "lightrig",
+      "components": {
+        "hdri": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-07T17:00:00+00:00",
+              "author": "d.kim",
+              "notes": "",
+              "dependencies": {}
+            },
+            "v002": {
+              "status": "PENDING",
+              "published": "2026-04-21T22:45:00+00:00",
+              "author": "d.kim",
+              "notes": "",
+              "dependencies": {}
+            }
+          }
+        },
+        "lights": {
+          "versions": {
+            "v001": {
+              "status": "APPROVED",
+              "published": "2026-04-08T11:00:00+00:00",
+              "author": "d.kim",
+              "notes": "",
+              "dependencies": {
+                "hdri": "v002"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

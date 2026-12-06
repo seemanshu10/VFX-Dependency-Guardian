@@ -1,0 +1,128 @@
+{
+  "asset": "crowd_crew",
+  "name": "Deck Crew Agent",
+  "type": "crowd",
+  "created": "2026-04-14T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-14T11:15:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v002": {
+          "status": "PENDING",
+          "published": "2026-04-24T08:40:00+00:00",
+          "author": "a.chen",
+          "notes": ""
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-15T12:30:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-21T15:00:00+00:00",
+          "author": "y.park",
+          "notes": "Wear and dirt pass."
+        },
+        "v003": {
+          "status": "AVAILABLE",
+          "published": "2026-04-29T20:15:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-20T10:15:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-05-02T13:50:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-05-13T13:50:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v004": {
+          "status": "AVAILABLE",
+          "published": "2026-05-18T13:50:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "rig": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-17T13:45:00+00:00",
+          "author": "b.costa",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-27T11:00:00+00:00",
+          "author": "m.okafor",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-05-09T13:40:00+00:00",
+          "author": "b.costa",
+          "notes": ""
+        }
+      }
+    },
+    "anim": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-30T10:40:00+00:00",
+          "author": "c.obi",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-05-08T12:15:00+00:00",
+          "author": "n.haddad",
+          "notes": ""
+        }
+      }
+    },
+    "agent": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-19T10:00:00+00:00",
+          "author": "r.silva",
+          "notes": ""
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-05-03T13:20:00+00:00",
+          "author": "r.silva",
+          "notes": "Awaiting review."
+        }
+      }
+    }
+  }
+}

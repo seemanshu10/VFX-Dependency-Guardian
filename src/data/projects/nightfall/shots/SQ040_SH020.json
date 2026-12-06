@@ -1,0 +1,39 @@
+{
+  "shot": "SQ040_SH020",
+  "sequence": "SQ040",
+  "name": "SH020",
+  "build": "2026-04-16T11:30:00+00:00",
+  "author": "R.Patel",
+  "packages": {
+    "env_docks": {
+      "model": "v004",
+      "texture": "v001",
+      "shader": "v005",
+      "lookdev": "v002",
+      "layout": "v002",
+      "proxy": "v001"
+    },
+    "char_detective": {
+      "model": "v004",
+      "rig": "v002",
+      "texture": "v001",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v002",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v002"
+    },
+    "vehicle_police_car": {
+      "model": "v002",
+      "texture": "v003",
+      "shader": "v001",
+      "rig": "v001",
+      "proxy": "v001"
+    },
+    "lightrig_int_club": {
+      "hdri": "v003",
+      "lights": "v001"
+    }
+  }
+}

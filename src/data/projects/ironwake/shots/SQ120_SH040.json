@@ -1,0 +1,37 @@
+{
+  "shot": "SQ120_SH040",
+  "sequence": "SQ120",
+  "name": "SH040",
+  "build": "2026-07-01T23:45:00+00:00",
+  "author": "J.Kowalski",
+  "packages": {
+    "env_engine_room": {
+      "model": "v002",
+      "texture": "v002",
+      "shader": "v002",
+      "lookdev": "v002",
+      "layout": "v005",
+      "proxy": "v001"
+    },
+    "char_pilot": {
+      "model": "v003",
+      "rig": "v003",
+      "texture": "v004",
+      "shader": "v002",
+      "groom": "v001",
+      "blendshape": "v003",
+      "anim": "v003",
+      "cache": "v003"
+    },
+    "prop_helmet": {
+      "model": "v003",
+      "texture": "v001",
+      "rig": "v002"
+    },
+    "lightrig_ext_storm": {
+      "hdri": "v002",
+      "lights": "v004",
+      "legacy_cache": "v001"
+    }
+  }
+}

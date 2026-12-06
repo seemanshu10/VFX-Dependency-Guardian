@@ -1,0 +1,40 @@
+{
+  "asset": "fx_embers",
+  "name": "Floating Embers",
+  "type": "fx",
+  "created": "2026-06-10T09:00:00+00:00",
+  "components": {
+    "fx": {
+      "versions": {
+        "v001": {
+          "status": "PENDING",
+          "published": "2026-06-10T14:50:00+00:00",
+          "author": "p.nair",
+          "notes": ""
+        }
+      }
+    },
+    "cache": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-06-14T09:15:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-06-28T13:50:00+00:00",
+          "author": "j.rivera",
+          "notes": "Resim with new collisions."
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-07-07T10:50:00+00:00",
+          "author": "j.rivera",
+          "notes": ""
+        }
+      }
+    }
+  }
+}

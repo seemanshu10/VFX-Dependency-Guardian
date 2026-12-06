@@ -1,0 +1,50 @@
+{
+  "shot": "SQ320_SH030",
+  "sequence": "SQ320",
+  "name": "SH030",
+  "build": "2026-06-04T21:30:00+00:00",
+  "author": "M.Lindqvist",
+  "packages": {
+    "set_airlock": {
+      "model": "v002",
+      "texture": "v002",
+      "shader": "v003",
+      "layout": "v004",
+      "proxy": "v001",
+      "lookdev": "v004"
+    },
+    "char_commander": {
+      "model": "v002",
+      "rig": "v002",
+      "texture": "v003",
+      "shader": "v002",
+      "groom": "v002",
+      "blendshape": "v005",
+      "cloth": "v001",
+      "anim": "v003",
+      "cache": "v004"
+    },
+    "vehicle_station_pod": {
+      "model": "v002",
+      "texture": "v001",
+      "shader": "v001",
+      "rig": "v003",
+      "proxy": "v004"
+    },
+    "vehicle_rover": {
+      "model": "v002",
+      "texture": "v002",
+      "rig": "v001",
+      "lookdev": "v002",
+      "proxy": "v003"
+    },
+    "dmp_earthrise": {
+      "painting": "v005",
+      "projection": "v003"
+    },
+    "lightrig_ext_lunar": {
+      "hdri": "v002",
+      "lights": "v003"
+    }
+  }
+}

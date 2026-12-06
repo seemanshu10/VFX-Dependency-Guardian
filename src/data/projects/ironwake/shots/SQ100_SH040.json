@@ -1,0 +1,38 @@
+{
+  "shot": "SQ100_SH040",
+  "sequence": "SQ100",
+  "name": "SH040",
+  "build": "2026-06-28T17:45:00+00:00",
+  "author": "A.Mendes",
+  "packages": {
+    "env_ocean": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v005",
+      "lookdev": "v002",
+      "layout": "v001",
+      "scatter": "v003",
+      "proxy": "v005"
+    },
+    "creature_leviathan": {
+      "model": "v002",
+      "rig": "v004",
+      "shader": "v003",
+      "groom": "v002",
+      "muscle": "v001",
+      "anim": "v004",
+      "cache": "v001"
+    },
+    "crowd_crew": {
+      "model": "v002",
+      "texture": "v003",
+      "shader": "v004",
+      "rig": "v003",
+      "anim": "v002"
+    },
+    "lightrig_ext_storm": {
+      "hdri": "v002",
+      "lights": "v004"
+    }
+  }
+}

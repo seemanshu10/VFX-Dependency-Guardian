@@ -1,0 +1,120 @@
+{
+  "asset": "env_bridge",
+  "name": "Ship Bridge",
+  "type": "environment",
+  "created": "2026-04-10T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-04-10T12:05:00+00:00",
+          "author": "f.weber",
+          "notes": "Added secondary detail."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-04-15T12:00:00+00:00",
+          "author": "f.weber",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-04-20T10:05:00+00:00",
+          "author": "f.weber",
+          "notes": "Added secondary detail."
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-04-14T15:30:00+00:00",
+          "author": "s.dubois",
+          "notes": "UDIM resolution bumped to 8K."
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-18T15:40:00+00:00",
+          "author": "y.park",
+          "notes": "Roughness response fixed."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-04-30T20:30:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "lookdev": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-13T11:45:00+00:00",
+          "author": "l.novak",
+          "notes": "Lighting response reworked."
+        }
+      }
+    },
+    "layout": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-04-18T16:05:00+00:00",
+          "author": "t.brandt",
+          "notes": "Camera-driven layout adjustments."
+        },
+        "v002": {
+          "status": "APPROVED",
+          "published": "2026-05-02T13:15:00+00:00",
+          "author": "t.brandt",
+          "notes": "Set dressing update."
+        }
+      }
+    },
+    "scatter": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-15T13:15:00+00:00",
+          "author": "v.singh",
+          "notes": ""
+        },
+        "v002": {
+          "status": "PENDING",
+          "published": "2026-04-28T17:00:00+00:00",
+          "author": "v.singh",
+          "notes": "Supervisor feedback addressed."
+        }
+      }
+    },
+    "proxy": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-04-28T15:15:00+00:00",
+          "author": "l.novak",
+          "notes": "Awaiting review."
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-05-12T16:30:00+00:00",
+          "author": "t.brandt",
+          "notes": "Minor fixes."
+        },
+        "v003": {
+          "status": "PENDING",
+          "published": "2026-05-23T21:15:00+00:00",
+          "author": "t.brandt",
+          "notes": "Minor fixes."
+        }
+      }
+    }
+  }
+}

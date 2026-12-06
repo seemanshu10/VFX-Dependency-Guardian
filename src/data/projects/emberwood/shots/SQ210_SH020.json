@@ -1,0 +1,55 @@
+{
+  "shot": "SQ210_SH020",
+  "sequence": "SQ210",
+  "name": "SH020",
+  "build": "2026-08-25T09:30:00+00:00",
+  "author": "K.Adeyemi",
+  "packages": {
+    "env_village": {
+      "model": "v001",
+      "texture": "v002",
+      "shader": "v002",
+      "lookdev": "v002",
+      "layout": "v001",
+      "scatter": "v001",
+      "proxy": "v002"
+    },
+    "creature_owl": {
+      "model": "v002",
+      "rig": "v002",
+      "texture": "v005",
+      "shader": "v003",
+      "groom": "v003",
+      "muscle": "v002",
+      "anim": "v001",
+      "cache": "v001"
+    },
+    "prop_bow": {
+      "model": "v002",
+      "texture": "v001",
+      "shader": "v001",
+      "rig": "v002"
+    },
+    "prop_lantern": {
+      "model": "v003",
+      "texture": "v002",
+      "shader": "v001",
+      "rig": "v001"
+    },
+    "fx_embers": {
+      "fx": "v001",
+      "cache": "v003"
+    },
+    "veg_pine": {
+      "model": "v002",
+      "texture": "v003",
+      "shader": "v002",
+      "proxy": "v004",
+      "scatter": "v002"
+    },
+    "lightrig_int_cave": {
+      "hdri": "v002",
+      "lights": "v002"
+    }
+  }
+}

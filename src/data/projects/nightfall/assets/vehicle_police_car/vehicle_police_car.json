@@ -1,0 +1,92 @@
+{
+  "asset": "vehicle_police_car",
+  "name": "Police Cruiser",
+  "type": "vehicle",
+  "created": "2026-02-15T09:00:00+00:00",
+  "components": {
+    "model": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-02-15T17:00:00+00:00",
+          "author": "h.ito",
+          "notes": "Hero closeup detail pass."
+        }
+      }
+    },
+    "texture": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-02-19T11:15:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        },
+        "v002": {
+          "status": "DEPRECATED",
+          "published": "2026-03-03T13:00:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        },
+        "v003": {
+          "status": "AVAILABLE",
+          "published": "2026-03-15T18:15:00+00:00",
+          "author": "s.dubois",
+          "notes": ""
+        }
+      }
+    },
+    "shader": {
+      "versions": {
+        "v001": {
+          "status": "AVAILABLE",
+          "published": "2026-02-23T15:20:00+00:00",
+          "author": "y.park",
+          "notes": ""
+        }
+      }
+    },
+    "rig": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-02-27T13:50:00+00:00",
+          "author": "m.okafor",
+          "notes": ""
+        }
+      }
+    },
+    "lookdev": {
+      "versions": {
+        "v001": {
+          "status": "DEPRECATED",
+          "published": "2026-03-03T17:30:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v002": {
+          "status": "AVAILABLE",
+          "published": "2026-03-08T15:20:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        },
+        "v003": {
+          "status": "APPROVED",
+          "published": "2026-03-12T16:30:00+00:00",
+          "author": "g.rossi",
+          "notes": ""
+        }
+      }
+    },
+    "proxy": {
+      "versions": {
+        "v001": {
+          "status": "APPROVED",
+          "published": "2026-03-02T12:50:00+00:00",
+          "author": "l.novak",
+          "notes": ""
+        }
+      }
+    }
+  }
+}
