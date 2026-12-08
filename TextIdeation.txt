@@ -300,3 +300,12 @@ The validator is the product.
 The CLI/GUI are just interfaces to it.
 
 That will showcase your Python + Pipeline + Software Engineering skills far better than a flashy UI or an over-engineered database.
+
+# postgres sql password 1234567
+
+
+psql -U guardian_app -d vfx_guardian -v ON_ERROR_STOP=1 -f db/schema.sql
+
+psql -U guardian_app -d vfx_guardian -c "\dt"
+
+psql -U guardian_app -d vfx_guardian -c "\d component_versions"
